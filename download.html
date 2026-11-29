@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Download · MediaVerse Studio</title>
-<meta name="description" content="Download the MediaVerse Studio 0.9.1 public beta for Windows 11 and Android, with checksums, the source code and the code signing policy.">
+<meta name="description" content="Download the MediaVerse Studio 0.9.2 public beta for Windows 11 and Android, with checksums, the source code and the code signing policy.">
 <link rel="icon" href="favicon.png">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -16,20 +16,20 @@
 
 <main class="page wrap">
 <h1>Download MediaVerse Studio</h1>
-<p>The current release is <b>0.9.1 (public beta)</b>, published on 26 November 2026. MediaVerse Studio is free software under the GNU GPL, version 3 or later: no adverts, no accounts, no tracking. It is a beta, so please back up your music before using the tools that change files (each has an undo), and <a href="https://github.com/MediaVerseStudio/MediaVerse-Studio/issues/new/choose">tell us what you find</a>.</p>
+<p>The current release is <b>0.9.2 (public beta)</b>, published on 28 November 2026. MediaVerse Studio is free software under the GNU GPL, version 3 or later: no adverts, no accounts, no tracking. It is a beta, so please back up your music before using the tools that change files (most have an undo), and <a href="https://github.com/MediaVerseStudio/MediaVerse-Studio/issues/new/choose">tell us what you find</a>.</p>
 
 <h2>Windows 11</h2>
-<p class="cta"><a class="button" href="https://github.com/MediaVerseStudio/MediaVerse-Studio/releases/download/v0.9.1/MediaVerse-Studio-Setup.exe">Download the Windows installer (160 MB)</a></p>
+<p class="cta"><a class="button" href="https://github.com/MediaVerseStudio/MediaVerse-Studio/releases/download/v0.9.2/MediaVerse-Studio-Setup.exe">Download the Windows installer (160 MB)</a></p>
 <ul>
 <li>A per-user installer: no administrator rights needed. Windows 11, 64-bit.</li>
 <li><b>This beta installer is not code signed yet</b> (see the code signing section below). Windows SmartScreen therefore says &ldquo;Windows protected your PC&rdquo;: choose <i>More info</i>, then <i>Run anyway</i>.</li>
-<li>Updating from 0.9.0: close MediaVerse Studio, then run the installer.</li>
+<li>Updating from an earlier beta: close MediaVerse Studio, then run the installer.</li>
 </ul>
 
 <h2>Android</h2>
-<p class="cta"><a class="button" href="https://github.com/MediaVerseStudio/MediaVerse-Studio/releases/download/v0.9.1/MediaVerse-Studio-0.9.1.apk">Download the Android app (12 MB)</a></p>
+<p class="cta"><a class="button" href="https://github.com/MediaVerseStudio/MediaVerse-Studio/releases/download/v0.9.2/MediaVerse-Studio-0.9.2.apk">Download the Android app (12 MB)</a></p>
 <ul>
-<li>Android 11 or newer. Open the file on your phone and allow &ldquo;install unknown apps&rdquo; for the app you opened it from. Install it over 0.9.0; your data is kept.</li>
+<li>Android 11 or newer. Open the file on your phone and allow &ldquo;install unknown apps&rdquo; for the app you opened it from. Install it over an earlier beta; your data is kept.</li>
 <li>It is signed with the project&rsquo;s own key. A Google Play version comes later; if you install that, uninstall this one first.</li>
 </ul>
 
@@ -39,29 +39,28 @@
 <li><b>Google TV</b> (from the Android app) comes next. <b><a href="linux.html">Linux</a></b> is in development; a first test build exists, with no public download yet.</li>
 </ul>
 
-<h2 id="new">New in 0.9.1</h2>
+<h2 id="new">New in 0.9.2</h2>
 <ul>
-<li><b>Fixed, playlists kept with Jellyfin:</b> in 0.9.0, a song that became available on a phone or computer after its playlist had synced could be removed from the Jellyfin playlist at the next sync. Update every device that syncs. At its first sync after updating, a song you removed from a playlist just before may come back once; remove it again.</li>
-<li>Phone and computer in step over Wi-Fi, with no server, and new music sent from the phone to the computer.</li>
-<li>Covers put inside every song, as sensibly sized JPEG pictures; long jobs show progress and can run in five-minute pieces.</li>
-<li>A new playback screen on the phone, matching playback buttons everywhere, and synced music in the phone&rsquo;s Music folder.</li>
-<li>Profiles on Jellyfin (new, and the design will change).</li>
-<li>Fixes to the cover wall, the lyrics editor, the Artwork page and old iTunes tags.</li>
+<li><b>Casting volume:</b> the app takes up the device&rsquo;s own volume instead of pushing the computer&rsquo;s or phone&rsquo;s onto it. A new cast starts at 20% at most, the volume keys move in smaller steps, and a TV with a fixed volume (playing through a stereo, for example) can be made quieter from the app. These controls are new and have had little use on real devices.</li>
+<li><b>Sonos and other DLNA devices</b> now follow the player bar&rsquo;s volume (contributed by Jason Williams).</li>
+<li><b>Lyrics:</b> blank lines separate verses and are no longer timed or highlighted. A new button under Review &gt; Lyrics removes those times across your library; it has no undo, so back up first.</li>
+<li>Newer versions of the underlying parts, including Electron and the CD reading libraries.</li>
 </ul>
+<p class="note">Still on 0.9.0? Update every device that syncs: in 0.9.0 a sync could remove a song from a Jellyfin playlist. At its first sync after updating, a song you removed from a playlist just before may come back once; remove it again.</p>
 
 <h2>Source code and checking your download</h2>
-<p class="cta"><a class="button ghost" href="https://github.com/MediaVerseStudio/MediaVerse-Studio/releases/download/v0.9.1/MediaVerse-Studio-Source-26a2665.zip">Source bundle for this build (18 MB)</a><a class="button ghost" href="https://github.com/MediaVerseStudio/MediaVerse-Studio">The repository on GitHub</a><a class="button ghost" href="https://github.com/MediaVerseStudio/MediaVerse-Studio/releases/tag/v0.9.1">Release notes and all files</a></p>
+<p class="cta"><a class="button ghost" href="https://github.com/MediaVerseStudio/MediaVerse-Studio/releases/download/v0.9.2/MediaVerse-Studio-Source-31eb613.zip">Source bundle for this build (18 MB)</a><a class="button ghost" href="https://github.com/MediaVerseStudio/MediaVerse-Studio">The repository on GitHub</a><a class="button ghost" href="https://github.com/MediaVerseStudio/MediaVerse-Studio/releases/tag/v0.9.2">Release notes and all files</a></p>
 <p>The source bundle holds the program&rsquo;s source and the exact third-party source archives it uses (libcdio, LAME and libiconv are GPL or LGPL, so the source is offered with the program). To check a download, run <code>Get-FileHash &lt;file&gt;</code> in PowerShell and compare it with the SHA-256 value here:</p>
 <ul>
-<li>MediaVerse-Studio-Setup.exe<br><code style="word-break:break-all">257537829d92620ed27450cd09dcd9907382be51f5e366db5a783b8177fecf8f</code></li>
-<li>MediaVerse-Studio-0.9.1.apk<br><code style="word-break:break-all">a531a20a32cf69f0485b66e3962c01f93943c56e97f1c51c90f31491f6615d02</code></li>
-<li>MediaVerse-Studio-Source-26a2665.zip<br><code style="word-break:break-all">58d8f418106c4b2726b52da9ac601773ab5f4cb49b803af3dadbcd501bafbf76</code></li>
+<li>MediaVerse-Studio-Setup.exe<br><code style="word-break:break-all">b33c34a10109c58e9d2a1a567ad20983766195d7381e8e1233ab00212752aa99</code></li>
+<li>MediaVerse-Studio-0.9.2.apk<br><code style="word-break:break-all">cf735b48ffaf0aaff117594f1c0f49328b57c27664f401b22d3ee695cbe7495c</code></li>
+<li>MediaVerse-Studio-Source-31eb613.zip<br><code style="word-break:break-all">c3d03044e15e81cedc9175ce0799036483b458f4bf3f94cffeeae424bdb8679c</code></li>
 </ul>
 
 <h2 id="signing">Code signing policy</h2>
 <p>This project uses the <a href="https://signpath.org/">SignPath Foundation</a> for code signing. <b>Free code signing provided by <a href="https://signpath.io/">SignPath.io</a>, certificate by SignPath Foundation.</b></p>
 <ul>
-<li><b>Status:</b> the 0.9.1 beta installer above is not signed yet. Windows installers published on this page after the SignPath Foundation certificate is in use are signed, and this page will say so.</li>
+<li><b>Status:</b> the 0.9.2 beta installer above is not signed yet. Windows installers published on this page after the SignPath Foundation certificate is in use are signed, and this page will say so.</li>
 <li><b>What is signed:</b> only the project&rsquo;s own Windows installer and program files, built from the public source in this repository. Nothing from other projects is signed with this certificate.</li>
 <li><b>Roles:</b> the committer, reviewer and approver is the project owner, Kris Turner (<a href="https://github.com/kris-sparky">@kris-sparky</a>). Every release is approved by hand before it is signed.</li>
 <li><b>Privacy:</b> the program does not send your music, your library or any usage data to the project, and has no telemetry. It contacts an outside service only for a feature you use (for example MusicBrainz for a disc lookup, or LRCLIB for lyrics), sending only what that lookup needs. Details: <a href="privacy.html">privacy</a>.</li>
