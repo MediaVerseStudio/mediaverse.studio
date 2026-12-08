@@ -25,7 +25,7 @@
   /* The whole layout drifts a few pixels over many minutes (burn-in care, as in the TV app). */
   #stage { position: absolute; inset: 0; display: grid; grid-template-columns: 34vw 1fr; gap: 5vw; align-items: center; padding: 8vh 7vw; animation: drift 900s linear infinite; }
   @keyframes drift { 0% { transform: translate(0, 0); } 25% { transform: translate(14px, -8px); } 50% { transform: translate(-6px, -14px); } 75% { transform: translate(-14px, 6px); } 100% { transform: translate(0, 0); } }
-  #cover { width: 34vw; aspect-ratio: 1; object-fit: contain; background: #120d0a; box-shadow: 0 20px 60px rgba(0, 0, 0, 0.7); }
+  #cover { width: 34vw; aspect-ratio: 1; object-fit: cover; background: #120d0a; box-shadow: 0 20px 60px rgba(0, 0, 0, 0.7); }
   #cover[hidden] { display: block; visibility: hidden; }
   #words { min-width: 0; }
   #artist { margin: 0; font-size: 2.2vw; color: var(--dim); text-transform: uppercase; letter-spacing: 0.08em; }
@@ -34,9 +34,10 @@
   #bar { margin-top: 3vh; height: 0.6vh; background: rgba(255, 255, 255, 0.12); }
   #bar i { display: block; height: 100%; width: 100%; background: var(--accent); transform: scaleX(0); transform-origin: left; transition: transform 0.9s linear; }
   #times { display: flex; justify-content: space-between; margin-top: 0.8vh; font-size: 1.3vw; color: var(--dim); }
-  #lyrics { margin-top: 4vh; height: 30vh; overflow: hidden; position: relative; font-size: 2.1vw; line-height: 1.5; }
+  #lyrics { margin-top: 4vh; height: 30vh; overflow: hidden; position: relative; font-size: 2.1vw; line-height: 1.5; mask-image: linear-gradient(transparent, #000 12%, #000 88%, transparent); -webkit-mask-image: linear-gradient(transparent, #000 12%, #000 88%, transparent); }
   #lines { position: absolute; left: 0; right: 0; top: 0; transition: transform 0.7s ease-out; }
   #lines p { margin: 0; color: rgba(244, 236, 229, 0.45); transition: color 0.4s, opacity 0.4s; }
+  #lines p.gap { margin-top: 1.25em; }
   #lines p.now { color: var(--ink); }
   #lines p.past { opacity: 0.5; }
   #idle { position: absolute; inset: 0; display: grid; place-items: center; text-align: center; color: var(--dim); font-size: 2vw; }
@@ -73,34 +74,63 @@
   const events = cast.framework.events.EventType;
   let lyrics = { synced: false, lines: [], plain: "" };
   let shownLine = -1;
+  let plainOffset = "";
+  let cachedRows = [];
 
-  const clock = (s) => {
-    if (!isFinite(s) || s < 0) return "";
-    s = Math.floor(s);
-    return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
+  const clock = (seconds) => {
+    if (!Number.isFinite(seconds) || seconds < 0) return "";
+    const whole = Math.floor(seconds);
+    const hours = Math.floor(whole / 3600);
+    const minutes = Math.floor((whole % 3600) / 60);
+    const secs = String(whole % 60).padStart(2, "0");
+    return hours > 0 ? `${hours}:${String(minutes).padStart(2, "0")}:${secs}` : `${minutes}:${secs}`;
   };
 
-  /** The cover's strongest colour for the accent (the share sends covers with CORS, so they can be read). */
+  const hslToRgb = (h, s, l) => {
+    const c = (1 - Math.abs(2 * l - 1)) * s;
+    const x = c * (1 - Math.abs(((h / 60) % 2) - 1));
+    const m = l - c / 2;
+    const [r, g, b] = h < 60 ? [c, x, 0] : h < 120 ? [x, c, 0] : h < 180 ? [0, c, x] : h < 240 ? [0, x, c] : h < 300 ? [x, 0, c] : [c, 0, x];
+    return [Math.round((r + m) * 255), Math.round((g + m) * 255), Math.round((b + m) * 255)];
+  };
+
+  /** The cover's strongest colour family (matching the TV app's 12-hue palette weightings, silver for B&W). */
   function colourFrom(image) {
     try {
       const canvas = document.createElement("canvas");
-      canvas.width = canvas.height = 24;
+      canvas.width = canvas.height = 32;
       const pen = canvas.getContext("2d");
-      pen.drawImage(image, 0, 0, 24, 24);
-      const data = pen.getImageData(0, 0, 24, 24).data;
-      let best = null, bestScore = 0;
-      for (let i = 0; i < data.length; i += 4) {
-        const [r, g, b] = [data[i], data[i + 1], data[i + 2]];
-        const max = Math.max(r, g, b), min = Math.min(r, g, b);
-        const light = (max + min) / 510;
-        const sat = max === min ? 0 : (max - min) / (255 - Math.abs(max + min - 255));
-        const score = sat ** 3 * (1 - Math.abs(light - 0.55));
-        if (light > 0.15 && light < 0.92 && score > bestScore) { bestScore = score; best = [r, g, b]; }
+      pen.drawImage(image, 0, 0, 32, 32);
+      const data = pen.getImageData(0, 0, 32, 32).data;
+      const buckets = Array.from({ length: 12 }, () => ({ weight: 0, x: 0, y: 0, s: 0 }));
+      let seen = 0;
+      for (let i = 0; i + 3 < data.length; i += 4) {
+        if (data[i + 3] < 128) continue;
+        seen++;
+        const rn = data[i] / 255, gn = data[i + 1] / 255, bn = data[i + 2] / 255;
+        const max = Math.max(rn, gn, bn), min = Math.min(rn, gn, bn);
+        const l = (max + min) / 2;
+        if (max === min || l < 0.08 || l > 0.92) continue;
+        const d = max - min;
+        const s = l > 0.5 ? d / (2 - max - min) : d / (max + min);
+        if (s < 0.14) continue;
+        const h = (max === rn ? (gn - bn) / d + (gn < bn ? 6 : 0) : max === gn ? (bn - rn) / d + 2 : (rn - gn) / d + 4) * 60;
+        const warm = h >= 12 && h <= 46 && s < 0.45 ? 0.2 : 1; // down-weight sepia/wood/skin tans
+        const w = s ** 4 * warm;
+        const bucket = buckets[Math.floor(h / 30) % 12];
+        const rad = (h * Math.PI) / 180;
+        bucket.weight += w;
+        bucket.x += Math.cos(rad) * w;
+        bucket.y += Math.sin(rad) * w;
+        bucket.s += s * w;
       }
-      if (!best || bestScore < 0.05) return null;
-      // Lifted so it reads on the dark screen.
-      const lift = (c) => Math.round(c + (255 - c) * 0.25);
-      return best.map(lift);
+      if (!seen) return null;
+      let top = null;
+      for (const b of buckets) if (b.weight > 0 && (!top || b.weight > top.weight)) top = b;
+      if (!top) return [184, 190, 200]; // neutral silver for black-and-white/grey covers
+      const hue = ((Math.atan2(top.y, top.x) * 180) / Math.PI + 360) % 360;
+      const sat = Math.max(0.45, Math.min(0.88, top.s / top.weight));
+      return hslToRgb(hue, sat, 0.68);
     } catch (error) {
       return null;
     }
@@ -128,43 +158,72 @@
     document.documentElement.style.setProperty("--accent-rgb", value.join(", "));
   }
 
+  function recomputeCachedRows() {
+    const box = $("lines");
+    cachedRows = Array.from(box.children, (el) => ({ el, top: el.offsetTop, height: el.offsetHeight }));
+    if (lyrics.synced && shownLine >= 0 && cachedRows.length) {
+      const target = cachedRows[Math.max(0, Math.min(shownLine, cachedRows.length - 1))];
+      const centre = $("lyrics").clientHeight / 2 - target.height / 2;
+      box.style.transform = `translateY(${Math.min(0, centre - target.top)}px)`;
+    }
+  }
+  window.addEventListener("resize", recomputeCachedRows);
+
   function showLyrics(data) {
     lyrics = { synced: !!data?.synced && Array.isArray(data.lines) && data.lines.length > 0, lines: Array.isArray(data?.lines) ? data.lines : [], plain: typeof data?.plain === "string" ? data.plain : "" };
     shownLine = -1;
+    plainOffset = "";
     const box = $("lines");
     box.replaceChildren();
     box.style.transform = "translateY(0)";
-    const texts = lyrics.synced ? lyrics.lines.map((l) => l.text) : lyrics.plain.split(/\r?\n/);
-    for (const text of texts.slice(0, 400)) {
+    const rawItems = lyrics.synced
+      ? lyrics.lines.map((l) => ({ text: l.text || "", gap: !!l.gap }))
+      : (() => {
+          const rows = [];
+          let pendingGap = false;
+          for (const raw of lyrics.plain.split(/\r?\n/)) {
+            if (!raw.trim()) pendingGap = true;
+            else {
+              rows.push({ text: raw, gap: rows.length > 0 && pendingGap });
+              pendingGap = false;
+            }
+          }
+          return rows;
+        })();
+    const clipped = rawItems.slice(0, 400);
+    for (const row of clipped) {
       const p = document.createElement("p");
-      p.textContent = text || " ";
+      if (row.gap) p.className = "gap";
+      p.textContent = row.text;
       box.append(p);
     }
-    $("lyrics").hidden = texts.filter((t) => t.trim()).length === 0;
+    $("lyrics").hidden = clipped.length === 0;
+    recomputeCachedRows();
   }
 
   function followLyrics(seconds, duration) {
     const box = $("lines");
-    const rows = box.children;
-    if (!rows.length) return;
-    let index;
-    if (lyrics.synced) {
-      const ms = seconds * 1000;
-      index = -1;
-      for (let i = 0; i < lyrics.lines.length; i++) if (lyrics.lines[i].ms <= ms) index = i;
-    } else {
-      // Plain lyrics roll up through the song, as in the TV app.
-      index = duration > 0 ? Math.floor((seconds / duration) * rows.length) : 0;
+    if (!cachedRows.length) return;
+    const viewport = $("lyrics").clientHeight;
+    if (!lyrics.synced) {
+      const scrollMax = Math.max(0, box.scrollHeight - viewport);
+      const y = duration > 0 && scrollMax > 0 ? Math.min(scrollMax, Math.max(0, (seconds / duration) * scrollMax)) : 0;
+      const next = `translateY(${(-Math.round(y))}px)`;
+      if (next !== plainOffset) box.style.transform = plainOffset = next;
+      return;
     }
+    const ms = seconds * 1000;
+    let index = -1;
+    for (let i = 0; i < lyrics.lines.length; i++) if (lyrics.lines[i].ms <= ms) index = i;
     if (index === shownLine) return;
     shownLine = index;
-    for (let i = 0; i < rows.length; i++) {
-      rows[i].classList.toggle("now", lyrics.synced && i === index);
-      rows[i].classList.toggle("past", i < index);
+    for (let i = 0; i < cachedRows.length; i++) {
+      cachedRows[i].el.classList.toggle("now", i === index);
+      cachedRows[i].el.classList.toggle("past", i < index);
     }
-    const target = rows[Math.max(0, index)];
-    const centre = $("lyrics").clientHeight / 2 - target.offsetHeight / 2;
-    box.style.transform = `translateY(${Math.min(0, centre - target.offsetTop)}px)`;
+    const target = cachedRows[Math.max(0, Math.min(index, cachedRows.length - 1))];
+    const centre = viewport / 2 - target.height / 2;
+    box.style.transform = `translateY(${Math.min(0, centre - target.top)}px)`;
   }
 
   function showSong(media) {
@@ -172,8 +231,13 @@
     $("artist").textContent = meta.artist || meta.albumArtist || "";
     $("title").textContent = meta.title || "";
     $("album").textContent = meta.albumName || "";
+    $("paused").hidden = true;
+    $("elapsed").textContent = "0:00";
+    $("bar").firstElementChild.style.transform = "scaleX(0)";
     const art = meta.images?.[0]?.url;
     const cover = $("cover");
+    cover.onload = null;
+    cover.onerror = null;
     if (art) {
       cover.crossOrigin = "anonymous";
       cover.onload = () => {
@@ -189,12 +253,14 @@
       cover.src = art;
     } else {
       cover.hidden = true;
+      cover.removeAttribute("src");
       paintBackdrop(null);
       setAccent(null);
     }
     $("total").textContent = clock(media?.duration);
-    showLyrics(media?.customData?.lyrics);
+    // Unhide #stage before measuring lyric row offsets so every line gets non-zero top/height.
     document.body.classList.add("is-playing");
+    showLyrics(media?.customData?.lyrics);
   }
 
   player.addEventListener(events.PLAYER_LOAD_COMPLETE, () => showSong(player.getMediaInformation()));
