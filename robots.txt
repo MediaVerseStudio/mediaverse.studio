@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /cast/
+Disallow: /review/
+
+Sitemap: https://mediaverse.studio/sitemap.xml
