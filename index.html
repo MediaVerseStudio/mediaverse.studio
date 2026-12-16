@@ -137,19 +137,159 @@
 <section class="wrap" aria-labelledby="share-title">
 <p class="verb">Share &amp; Sync</p>
 <h2 id="share-title">One library, every screen in your house</h2>
-<p class="lead">Your Windows PC is all you need to share and sync across your home network. Add an optional <a href="jellyfin.html">Jellyfin server</a> and your collection stays reachable even when the PC is asleep.</p>
-<div class="house">
-<div class="node"><b>Jellyfin server</b><span>Optional. Always-on hub for music, playlists, profiles, and flags</span></div>
-<div class="link">kept in step</div>
-<div class="node main"><b>Your computer</b><span>MediaVerse Studio<br>rip · organize · fix · play</span></div>
-<div class="links"><div class="link">Wi-Fi sync</div><div class="link">streams</div><div class="link">casts</div></div>
-<div class="stack">
-<div class="node"><b>Android &amp; Android Auto</b><span>Keep chosen albums offline, play anywhere, send new albums home</span></div>
-<div class="node"><b>Samsung Smart TVs</b><span>Remote-friendly living-room jukebox with big lyrics &amp; cover wall</span></div>
-<div class="node"><b>Speakers &amp; Cast</b><span>Chromecast, Google TV, and DLNA speakers with TLS security</span></div>
+<p class="lead">Everything connects across your home network in a flexible web. Start with just your Windows PC, add an optional <a href="jellyfin.html">Jellyfin server</a> so music stays reachable when the PC sleeps, or plug a USB thumb drive straight into a Samsung TV.</p>
+
+<div class="mesh-card" id="mesh-diagram">
+  <div class="mesh-legend" aria-hidden="true">
+    <span class="mesh-key"><i class="k-bi"></i> Two-way sync (music, playlists &amp; flags)</span>
+    <span class="mesh-key"><i class="k-stream"></i> Stream / Cast over Wi-Fi</span>
+    <span class="mesh-key"><i class="k-local"></i> Direct local USB</span>
+    <span class="mesh-hint">Hover or tap any device to trace its connections</span>
+  </div>
+  <svg class="mesh-svg" viewBox="0 0 1120 640" role="img" aria-label="Circular connectivity web showing how Your Computer, optional Jellyfin Server, Android and Android Auto, Samsung Smart TVs, Speakers and Cast, and a Local USB Drive interconnect on your home network.">
+    <defs>
+      <linearGradient id="mesh-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="var(--accent, #00b8f0)"/>
+        <stop offset="100%" stop-color="var(--accent-2, #aa5cc3)"/>
+      </linearGradient>
+      <marker id="arr-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+        <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="var(--accent, #00b8f0)"/>
+      </marker>
+      <marker id="arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+        <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="var(--accent-2, #aa5cc3)"/>
+      </marker>
+      <marker id="arr-s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+        <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#cbd5e1"/>
+      </marker>
+    </defs>
+
+    <!-- Subtle orbital home-network ring -->
+    <ellipse cx="560" cy="328" rx="400" ry="222" fill="none" stroke="rgba(255,255,255,0.07)" stroke-width="1.5" stroke-dasharray="6 8"/>
+
+    <!-- Center hub badge -->
+    <g class="mesh-center" opacity="0.55" pointer-events="none">
+      <circle cx="560" cy="336" r="56" fill="rgba(14,16,23,0.82)" stroke="rgba(255,255,255,0.09)" stroke-width="1.2"/>
+      <g transform="translate(534, 304) scale(0.205)" fill="none" stroke="url(#mesh-grad)" stroke-linecap="round" stroke-linejoin="round">
+        <polygon points="44,72 78,32 224,128 78,224 44,184" stroke-width="16"/>
+        <polygon points="94,80 176,128 94,176" stroke-width="16"/>
+        <line x1="78" y1="32" x2="94" y2="80" stroke-width="12"/>
+        <line x1="44" y1="72" x2="94" y2="80" stroke-width="12"/>
+        <line x1="44" y1="184" x2="94" y2="176" stroke-width="12"/>
+        <line x1="78" y1="224" x2="94" y2="176" stroke-width="12"/>
+        <line x1="176" y1="128" x2="224" y2="128" stroke-width="12"/>
+      </g>
+      <text x="560" y="368" text-anchor="middle" fill="#aeb7c8" font-size="10.5" font-weight="700" letter-spacing="1.6">HOME WI-FI</text>
+    </g>
+
+    <!-- ===== CONNECTIONS ===== -->
+    <!-- 1. PC <-> Jellyfin (top bi-directional) -->
+    <g class="mesh-edge" data-nodes="pc jellyfin">
+      <path d="M 412 104 Q 560 72 708 104" fill="none" stroke="url(#mesh-grad)" stroke-width="3" marker-start="url(#arr-a)" marker-end="url(#arr-b)"/>
+      <rect x="466" y="64" width="188" height="24" rx="12" class="edge-pill"/>
+      <text x="560" y="80" text-anchor="middle" class="edge-label is-accent">⇄ 2-way sync · playlists &amp; flags</text>
+    </g>
+
+    <!-- 2. PC <-> Android (left outer bi-directional) -->
+    <g class="mesh-edge" data-nodes="pc android">
+      <path d="M 222 162 Q 158 228 164 292" fill="none" stroke="var(--accent, #00b8f0)" stroke-width="2.6" marker-start="url(#arr-a)" marker-end="url(#arr-a)"/>
+      <rect x="44" y="213" width="152" height="24" rx="12" class="edge-pill"/>
+      <text x="120" y="229" text-anchor="middle" class="edge-label is-accent">⇄ Wi-Fi sync &amp; upload</text>
+    </g>
+
+    <!-- 3. Jellyfin <-> Android (upper-mid cross bi-directional) -->
+    <g class="mesh-edge" data-nodes="jellyfin android">
+      <path d="M 710 144 Q 505 204 294 316" fill="none" stroke="var(--accent-2, #aa5cc3)" stroke-width="2.4" marker-start="url(#arr-b)" marker-end="url(#arr-b)"/>
+      <rect x="380" y="197" width="150" height="24" rx="12" class="edge-pill"/>
+      <text x="455" y="213" text-anchor="middle" class="edge-label is-sec">⇄ Direct Jellyfin sync</text>
+    </g>
+
+    <!-- 4. PC -> Samsung TV (mid-right cross stream) -->
+    <g class="mesh-edge" data-nodes="pc tv">
+      <path d="M 408 148 Q 620 228 824 318" fill="none" stroke="var(--accent, #00b8f0)" stroke-width="2.3" stroke-dasharray="7 5" marker-end="url(#arr-a)"/>
+      <rect x="612" y="226" width="128" height="24" rx="12" class="edge-pill"/>
+      <text x="676" y="242" text-anchor="middle" class="edge-label">Streams on LAN →</text>
+    </g>
+
+    <!-- 5. Jellyfin -> Samsung TV (right outer stream) -->
+    <g class="mesh-edge" data-nodes="jellyfin tv">
+      <path d="M 898 162 Q 960 228 956 292" fill="none" stroke="var(--accent-2, #aa5cc3)" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#arr-b)"/>
+      <rect x="920" y="213" width="152" height="24" rx="12" class="edge-pill"/>
+      <text x="996" y="229" text-anchor="middle" class="edge-label is-sec">Streams anytime →</text>
+    </g>
+
+    <!-- 6. PC -> Speakers & Cast (inner-left cast) -->
+    <g class="mesh-edge" data-nodes="pc cast">
+      <path d="M 304 166 Q 348 340 370 492" fill="none" stroke="var(--accent, #00b8f0)" stroke-width="2.3" stroke-dasharray="7 5" marker-end="url(#arr-a)"/>
+      <rect x="298" y="392" width="120" height="24" rx="12" class="edge-pill"/>
+      <text x="358" y="408" text-anchor="middle" class="edge-label">Casts over Wi-Fi ↓</text>
+    </g>
+
+    <!-- 7. Android -> Speakers & Cast (bottom-left outer cast) -->
+    <g class="mesh-edge" data-nodes="android cast">
+      <path d="M 192 406 Q 225 486 286 528" fill="none" stroke="var(--accent, #00b8f0)" stroke-width="2.4" stroke-dasharray="7 5" marker-end="url(#arr-a)"/>
+      <rect x="92" y="468" width="146" height="24" rx="12" class="edge-pill"/>
+      <text x="165" y="484" text-anchor="middle" class="edge-label">Casts to TVs &amp; speakers</text>
+    </g>
+
+    <!-- 8. USB Drive -> Samsung TV (bottom-right direct local) -->
+    <g class="mesh-edge" data-nodes="usb tv">
+      <path d="M 860 518 Q 928 482 954 406" fill="none" stroke="#cbd5e1" stroke-width="2.4" marker-end="url(#arr-s)"/>
+      <rect x="890" y="468" width="150" height="24" rx="12" class="edge-pill"/>
+      <text x="965" y="484" text-anchor="middle" class="edge-label is-silver">Direct USB · no PC ↑</text>
+    </g>
+
+    <!-- ===== DEVICE NODES ===== -->
+    <!-- PC (Top-Left, Primary Studio Hub) -->
+    <g class="mesh-node is-main" data-node="pc" tabindex="0">
+      <rect x="148" y="66" width="262" height="96" rx="14" class="node-box"/>
+      <text x="279" y="99" text-anchor="middle" class="node-title">Your Computer</text>
+      <text x="279" y="121" text-anchor="middle" class="node-sub">MediaVerse Studio (Windows PC)</text>
+      <text x="279" y="141" text-anchor="middle" class="node-meta">rip · organize · fix · play · cast</text>
+    </g>
+
+    <!-- Jellyfin (Top-Right, Optional Always-On Hub) -->
+    <g class="mesh-node" data-node="jellyfin" tabindex="0">
+      <rect x="710" y="66" width="262" height="96" rx="14" class="node-box"/>
+      <text x="841" y="99" text-anchor="middle" class="node-title">Jellyfin Server</text>
+      <text x="841" y="121" text-anchor="middle" class="node-sub">Optional always-on home hub</text>
+      <text x="841" y="141" text-anchor="middle" class="node-meta">music · playlists · profiles · flags</text>
+    </g>
+
+    <!-- Android & Android Auto (Mid-Left) -->
+    <g class="mesh-node" data-node="android" tabindex="0">
+      <rect x="34" y="296" width="256" height="106" rx="14" class="node-box"/>
+      <text x="162" y="330" text-anchor="middle" class="node-title">Android &amp; Auto</text>
+      <text x="162" y="352" text-anchor="middle" class="node-sub">Keep albums offline, play in car</text>
+      <text x="162" y="372" text-anchor="middle" class="node-meta">sync with PC or Jellyfin · cast</text>
+    </g>
+
+    <!-- Samsung Smart TVs (Mid-Right) -->
+    <g class="mesh-node" data-node="tv" tabindex="0">
+      <rect x="830" y="296" width="256" height="106" rx="14" class="node-box"/>
+      <text x="958" y="330" text-anchor="middle" class="node-title">Samsung Smart TVs</text>
+      <text x="958" y="352" text-anchor="middle" class="node-sub">Remote-first living-room jukebox</text>
+      <text x="958" y="372" text-anchor="middle" class="node-meta">PC, Jellyfin, or local USB drive</text>
+    </g>
+
+    <!-- Speakers & Cast (Bottom-Left-Center) -->
+    <g class="mesh-node" data-node="cast" tabindex="0">
+      <rect x="266" y="498" width="268" height="96" rx="14" class="node-box"/>
+      <text x="400" y="531" text-anchor="middle" class="node-title">TVs &amp; Speakers (Cast)</text>
+      <text x="400" y="553" text-anchor="middle" class="node-sub">Chromecast, Google TV &amp; DLNA</text>
+      <text x="400" y="573" text-anchor="middle" class="node-meta">cast from PC or Android over Wi-Fi</text>
+    </g>
+
+    <!-- Local USB Thumb Drive (Bottom-Right-Center) -->
+    <g class="mesh-node" data-node="usb" tabindex="0">
+      <rect x="614" y="498" width="254" height="96" rx="14" class="node-box"/>
+      <text x="741" y="531" text-anchor="middle" class="node-title">USB Thumb Drive</text>
+      <text x="741" y="553" text-anchor="middle" class="node-sub">Plug straight into a Samsung TV</text>
+      <text x="741" y="573" text-anchor="middle" class="node-meta">works with zero server or PC</text>
+    </g>
+  </svg>
 </div>
-</div>
-<p class="note">Phones and TVs can also connect directly to Jellyfin. All sharing stays strictly on your home network.</p>
+
+<p class="note">Every connection stays strictly on your local home network—no cloud uploads, no accounts, and no subscriptions.</p>
 <div class="facts four">
 <div><h3>Two-way favorites &amp; playlists</h3><p>Favorites, playlists, and flagged songs stay in step automatically between your phone, TV, PC, and Jellyfin.</p></div>
 <div><h3>Flag issues from the couch or car</h3><p>Hear a skip or wrong tag while driving or watching TV? Tap Flag and it waits in your PC review queue.</p></div>
@@ -214,6 +354,42 @@
 <p><a href="beta.html">Join Beta</a> · <a href="zune-alternative.html">Zune Legacy</a> · <a href="compare.html">Compare</a> · <a href="download.html">Download</a> · <a href="roadmap.html">Roadmap</a> · <a href="linux.html">Linux</a> · <a href="privacy.html">Privacy</a> · <a href="support.html">Support</a> · <a href="https://github.com/MediaVerseStudio/MediaVerse-Studio">GitHub</a></p>
 <div class="foot-theme" aria-label="Site theme"><span>Theme:</span><span class="theme-dots" data-theme-dots="compact"></span></div></div></footer>
 <script>
+// Interactive hover/focus/tap trace for the home connectivity web.
+(function () {
+  var box = document.getElementById("mesh-diagram");
+  if (!box) return;
+  var nodes = box.querySelectorAll(".mesh-node");
+  var edges = box.querySelectorAll(".mesh-edge");
+  var pinned = null;
+  function show(id) {
+    box.classList.toggle("has-active", !!id);
+    var peers = {};
+    edges.forEach(function (e) {
+      var list = (e.getAttribute("data-nodes") || "").split(" ");
+      var lit = !!id && list.indexOf(id) !== -1;
+      e.classList.toggle("is-lit", lit);
+      if (lit) list.forEach(function (n) { peers[n] = true; });
+    });
+    nodes.forEach(function (n) {
+      var nid = n.getAttribute("data-node");
+      n.classList.toggle("is-active", nid === id);
+      n.classList.toggle("is-peer", !!id && nid !== id && !!peers[nid]);
+    });
+  }
+  nodes.forEach(function (n) {
+    var id = n.getAttribute("data-node");
+    n.addEventListener("mouseenter", function () { if (!pinned) show(id); });
+    n.addEventListener("mouseleave", function () { if (!pinned) show(null); });
+    n.addEventListener("focus", function () { if (!pinned) show(id); });
+    n.addEventListener("blur", function () { if (!pinned) show(null); });
+    n.addEventListener("click", function (ev) {
+      ev.stopPropagation();
+      pinned = pinned === id ? null : id;
+      show(pinned);
+    });
+  });
+  box.addEventListener("click", function () { if (pinned) { pinned = null; show(null); } });
+})();
 // Old links to sections that now have pages of their own.
 (function () {
   var moved = { beta: "beta.html", status: "roadmap.html", compare: "compare.html", rip: "windows.html#rip", fix: "windows.html#fix", find: "windows.html#fix", play: "windows.html#play", watch: "tv.html", connect: "jellyfin.html", carry: "android.html", cast: "windows.html#share", care: "windows.html#fix", see: "#devices", features: "#devices" };
