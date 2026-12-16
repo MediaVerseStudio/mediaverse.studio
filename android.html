@@ -3,30 +3,56 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Android · MediaVerse Studio</title>
-<meta name="description" content="The MediaVerse Studio Android app: play your own music, use it in Android Auto, keep chosen albums in step with your computer or Jellyfin server, and play to the TV. Free and open source.">
+<title>Android Offline Music Player with Wi-Fi PC Sync, Synced Lyrics &amp; Android Auto · MediaVerse Studio</title>
+<meta name="description" content="Free, open-source Zune HD-inspired Android music player: play offline music, use Android Auto, view time-synced lyrics, and wirelessly sync chosen albums from Windows or Jellyfin.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MediaVerse Studio">
+<meta property="og:url" content="https://mediaverse.studio/android.html">
+<meta property="og:title" content="MediaVerse Studio for Android &amp; Android Auto — Offline Music &amp; Wi-Fi Sync">
+<meta property="og:description" content="Zune HD spirit on Android: offline playback, synced lyrics, per-device EQ, Android Auto, and two-way Wi-Fi sync with your Windows PC or Jellyfin server.">
 <meta property="og:image" content="https://mediaverse.studio/img/phone-albums.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MediaVerse Studio for Android &amp; Android Auto">
+<meta name="twitter:description" content="Free, open-source offline music player with wireless PC/Jellyfin sync and synced lyrics. Google Play closed test open now.">
+<meta name="twitter:image" content="https://mediaverse.studio/img/phone-albums.jpg">
 <link rel="canonical" href="https://mediaverse.studio/android.html">
-<link rel="icon" href="favicon.png">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="logo.png">
 <link rel="stylesheet" href="style.css">
+<script src="theme.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "MediaVerse Studio for Android",
+  "applicationCategory": "MultimediaApplication",
+  "operatingSystem": "Android 11+",
+  "softwareVersion": "0.9.3",
+  "license": "https://www.gnu.org/licenses/gpl-3.0.html",
+  "downloadUrl": "https://mediaverse.studio/download.html",
+  "screenshot": "https://mediaverse.studio/img/phone-albums.jpg",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+}
+</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
-<a class="brand" href="./"><img src="img/emblem.png" alt="" width="46" height="32"><b>Media<span>Verse</span> Studio</b></a>
-<nav aria-label="Site"><a href="./">Home</a><a href="windows.html">Windows</a><a href="android.html" aria-current="page">Android</a><a href="tv.html">Smart TV</a><a href="jellyfin.html">Jellyfin</a><a href="linux.html">Linux</a><a href="download.html">Download</a><a href="roadmap.html">Roadmap</a><a href="support.html">Support</a></nav>
+<a class="brand" href="./"><svg class="brand-mark" viewBox="0 0 256 256" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="site-prism" x1="40" y1="36" x2="226" y2="218" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="var(--accent, #00b8f0)"/><stop offset="100%" stop-color="var(--accent-2, #aa5cc3)"/></linearGradient></defs><polygon points="44,72 78,32 224,128 78,224 44,184" stroke="url(#site-prism)" stroke-width="14" stroke-linejoin="round"/><polygon points="94,80 176,128 94,176" stroke="url(#site-prism)" stroke-width="14" stroke-linejoin="round"/><path d="M78 32 L94 80 M44 72 L94 80 M44 184 L94 176 M78 224 L94 176 M176 128 L224 128" stroke="url(#site-prism)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Media<span>Verse</span> Studio</b></a>
+<nav aria-label="Site"><a href="./">Home</a><a href="windows.html">Windows</a><a href="android.html" aria-current="page">Android</a><a href="tv.html">Smart TV</a><a href="jellyfin.html">Jellyfin</a><a href="zune-alternative.html">Zune Legacy</a><a href="compare.html">Compare</a><a href="download.html">Download</a><a class="nav-beta" href="beta.html">Join Beta</a></nav>
 </div></header>
 
 <main>
 <div class="band band-hero">
 <section class="hero tall wrap">
 <div>
-<p class="verb">Android</p>
+<div class="zune-bar" aria-hidden="true"></div>
+<p class="verb">Android &amp; Android Auto</p>
 <h1><span>Your music, with you,</span> in step with home.</h1>
-<p>A player for the music stored on your phone, in the same look as the computer and the TV. Choose what to keep from home, and it plays anywhere: no signal, no buffering, no subscription.</p>
-<p class="cta"><a class="button" href="download.html">Download the Android app</a><a class="button ghost" href="#sync">How syncing works</a></p>
-<p class="status">Public beta 0.9.3 · Android 11 or newer · direct .apk or Google Play closed test</p>
+<p>A clean, Zune HD-inspired player for the music stored on your phone, matching your computer and TV. Wirelessly sync chosen albums from home and play anywhere—no signal, no buffering, no subscription.</p>
+<p class="cta"><a class="button zune" href="beta.html">Join Google Play closed test</a><a class="button ghost" href="download.html">Download 0.9.3 APK</a><a class="button ghost" href="#sync">How syncing works</a></p>
+<p class="status">Public beta 0.9.3 · Android 11+ · Google Play closed test open now (help us hit 12 testers for 14 days!)</p>
 </div>
-<figure class="shot"><img src="img/phone-lyrics.jpg" alt="Now Playing on Android with time-stamped lyrics, flag and heart buttons, and playback controls" width="640" height="1318"></figure>
+<figure class="shot"><img src="img/phone-now-playing.jpg" alt="Now Playing on Android with full-bleed album art, beat-synced ambient glow, flag and heart buttons, and playback controls" width="640" height="1318" fetchpriority="high"></figure>
 </section>
 </div>
 
@@ -56,7 +82,7 @@
 <section class="wrap" aria-labelledby="car-title">
 <p class="verb">Drive</p>
 <h2 id="car-title">Android Auto</h2>
-<p class="lead">Browse artists, albums, genres and songs on the car's screen, search by voice, and control what is playing. Android Auto draws its own screens, so it looks like your car, not like the phone.</p>
+<p class="lead">Browse artists, albums, folders, genres, playlists, and songs on the car's screen, search by voice, and control what is playing. Android Auto draws its own screens, so it looks like your car, not like the phone.</p>
 <p class="note">Until the app is on Google Play, switch on <b>Unknown sources</b> in Android Auto's developer settings (open Android Auto's settings, tap the version ten times, then Developer settings) so the car will list it.</p>
 </section>
 </div>
@@ -96,17 +122,17 @@
 <div class="band band-night">
 <section class="wrap" aria-labelledby="install-title">
 <div class="callout">
-<h2 id="install-title">Installing it</h2>
-<p>Download the <b>.apk</b>, open it on the phone, and allow "install unknown apps" for the app you opened it from (or join the Google Play closed test when invited). Updating from an earlier beta keeps your data; switching between a sideloaded .apk and Google Play requires uninstalling the other first. It asks for access to your music, to notifications, and to devices on your local network. See <a href="privacy.html">Privacy</a>.</p>
-<p class="cta"><a class="button" href="download.html">Download</a></p>
+<h2 id="install-title">Join the Google Play closed test—or sideload the APK today</h2>
+<p>Our <strong>0.9.3 Google Play closed test is open right now</strong>. Joining for 14 days helps us pass Google's 12-tester requirement and publish publicly on Google Play (including automatic Android Auto support without developer mode). Prefer to try immediately? Download the signed <code>.apk</code> from the download page. If you switch between a sideloaded <code>.apk</code> and Google Play later, uninstall the other build first. See <a href="privacy.html">Privacy</a>.</p>
+<p class="cta"><a class="button zune" href="beta.html">Join the Google Play closed test</a><a class="button ghost" href="download.html">Download signed APK</a></p>
 </div>
 </section>
 </div>
 </main>
 
 <footer class="foot"><div class="wrap">
-<p>MediaVerse Studio is free software under the GNU GPL, version 3 or later. No ads, no tracking. Screenshots show an invented demo library.</p>
-<p><a href="https://github.com/MediaVerseStudio/MediaVerse-Studio">Source on GitHub</a> · <a href="download.html">Download</a> · <a href="privacy.html">Privacy</a> · <a href="support.html">Support</a> · <a href="https://github.com/MediaVerseStudio/MediaVerse-Studio/issues">Questions and problems</a></p>
-</div></footer>
+<p>MediaVerse Studio is free software under the GNU GPLv3+. No ads, no accounts, no tracking. Screenshots show an invented demo library.</p>
+<p><a href="beta.html">Join Beta</a> · <a href="zune-alternative.html">Zune Legacy</a> · <a href="compare.html">Compare</a> · <a href="download.html">Download</a> · <a href="roadmap.html">Roadmap</a> · <a href="linux.html">Linux</a> · <a href="privacy.html">Privacy</a> · <a href="support.html">Support</a> · <a href="https://github.com/MediaVerseStudio/MediaVerse-Studio">GitHub</a></p>
+<div class="foot-theme" aria-label="Site theme"><span>Theme:</span><span class="theme-dots" data-theme-dots="compact"></span></div></div></footer>
 </body>
 </html>

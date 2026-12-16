@@ -3,158 +3,220 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MediaVerse Studio: organize, fix and share your music at home</title>
-<meta name="description" content="Free, open-source software for the music you own: put the library in order, repair tags, covers and lyrics, and share it around the house on Windows, Android, Samsung TVs and Jellyfin.">
-<meta property="og:title" content="MediaVerse Studio: organize, fix and share your music at home">
-<meta property="og:description" content="Free and open source. Put your music library in order, repair it, and play it on every screen in the house. Public beta.">
+<title>MediaVerse Studio — Free Zune-Inspired Music Player &amp; Library Manager (Windows, Android, TV)</title>
+<meta name="description" content="Free, open-source music player and library manager inspired by Microsoft Zune Desktop and Zune HD. Rip CDs with AccurateRip, fix tags and synced lyrics with local AI, and wirelessly sync your music across Windows 11, Android, Samsung Smart TVs, and Jellyfin.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MediaVerse Studio">
+<meta property="og:url" content="https://mediaverse.studio/">
+<meta property="og:title" content="MediaVerse Studio — Your Music Collection, Treated Like Art Again">
+<meta property="og:description" content="A free, open-source spiritual successor to the Zune experience for Windows 11, Android, and Samsung Smart TVs. Join the public beta.">
 <meta property="og:image" content="https://mediaverse.studio/img/pc-now-playing.jpg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="1001">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MediaVerse Studio — Free Zune-Inspired Music Player &amp; Library Manager">
+<meta name="twitter:description" content="Organize, rip, fix tags and synced lyrics, and wirelessly sync the music you own across Windows 11, Android, Samsung TVs, and Jellyfin.">
+<meta name="twitter:image" content="https://mediaverse.studio/img/pc-now-playing.jpg">
 <link rel="canonical" href="https://mediaverse.studio/">
-<link rel="icon" href="favicon.png">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="logo.png">
 <link rel="stylesheet" href="style.css">
+<script src="theme.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "MediaVerse Studio",
+      "url": "https://mediaverse.studio/"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "MediaVerse Studio",
+      "applicationCategory": "MultimediaApplication",
+      "operatingSystem": "Windows 11, Android 11+, Samsung Tizen Smart TV",
+      "softwareVersion": "0.9.4",
+      "license": "https://www.gnu.org/licenses/gpl-3.0.html",
+      "url": "https://mediaverse.studio/",
+      "downloadUrl": "https://mediaverse.studio/download.html",
+      "screenshot": "https://mediaverse.studio/img/pc-now-playing.jpg",
+      "description": "Free, open-source Zune-inspired music player, AccurateRip CD ripper, tag and synced-lyrics studio, and Wi-Fi home sync ecosystem for Windows 11, Android, Samsung Smart TVs, and Jellyfin.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
-<a class="brand" href="./"><img src="img/emblem.png" alt="" width="46" height="32"><b>Media<span>Verse</span> Studio</b></a>
-<nav aria-label="Site"><a href="./" aria-current="page">Home</a><a href="windows.html">Windows</a><a href="android.html">Android</a><a href="tv.html">Smart TV</a><a href="jellyfin.html">Jellyfin</a><a href="linux.html">Linux</a><a href="download.html">Download</a><a href="roadmap.html">Roadmap</a><a href="support.html">Support</a></nav>
+<a class="brand" href="./"><svg class="brand-mark" viewBox="0 0 256 256" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="site-prism" x1="40" y1="36" x2="226" y2="218" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="var(--accent, #00b8f0)"/><stop offset="100%" stop-color="var(--accent-2, #aa5cc3)"/></linearGradient></defs><polygon points="44,72 78,32 224,128 78,224 44,184" stroke="url(#site-prism)" stroke-width="14" stroke-linejoin="round"/><polygon points="94,80 176,128 94,176" stroke="url(#site-prism)" stroke-width="14" stroke-linejoin="round"/><path d="M78 32 L94 80 M44 72 L94 80 M44 184 L94 176 M78 224 L94 176 M176 128 L224 128" stroke="url(#site-prism)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Media<span>Verse</span> Studio</b></a>
+<nav aria-label="Site"><a href="./" aria-current="page">Home</a><a href="windows.html">Windows</a><a href="android.html">Android</a><a href="tv.html">Smart TV</a><a href="jellyfin.html">Jellyfin</a><a href="zune-alternative.html">Zune Legacy</a><a href="compare.html">Compare</a><a href="download.html">Download</a><a class="nav-beta" href="beta.html">Join Beta</a></nav>
 </div></header>
 
 <main>
 <div class="band band-hero">
 <section class="hero wrap">
 <div>
-<div class="hero-logo"><img src="img/emblem-large.png" alt="" width="463" height="320"><img src="img/wordmark.png" alt="MediaVerse Studio" width="527" height="160"></div>
-<h1><span>Your music,</span><br>in order, in every room.</h1>
-<p>MediaVerse Studio is free, open-source software for the music you own. It organizes your library, fixes what years of ripping and downloading left behind, and shares it with the computers, phones, TVs and speakers in your home.</p>
-<p class="cta"><a class="button" href="download.html">Download the beta</a><a class="button ghost" href="#devices">See it on your devices</a></p>
-<p class="status">Public beta · Windows 11 &amp; Android (0.9.3) · Samsung TV 0.9.4 in store review</p>
+<div class="zune-bar" aria-hidden="true"></div>
+<p class="verb">Open-source public beta · Windows 11 · Android · Samsung TV</p>
+<h1><span>Your music,</span><br>treated like art again.</h1>
+<p>Built for people who still miss the <strong>Microsoft Zune</strong>—and still own their music. MediaVerse Studio pairs a living album-art player with AccurateRip CD ripping, local AI lyric timing, and wireless Wi-Fi sync across your PC, phone, and TV.</p>
+<p class="cta"><a class="button zune" href="beta.html">Join the beta</a><a class="button ghost" href="download.html">Download 0.9.4</a><a class="button ghost" href="zune-alternative.html">For Zune fans →</a></p>
+<ul class="trust-strip">
+<li>100% free &amp; open source (GPLv3)</li>
+<li>Read-only to browse &amp; listen</li>
+<li>No accounts, ads, or tracking</li>
+</ul>
+<div class="site-theme-picker" aria-label="Live theme preview">
+<div class="site-theme-head"><strong>Try the live app color picker</strong><span class="site-theme-active" data-theme-label>Jellyfin Prism</span></div>
+<div class="theme-dots" data-theme-dots="full"></div>
 </div>
-<figure class="shot"><img src="img/pc-now-playing.jpg" alt="Now Playing on Windows: the album cover, the artist and song, and lyrics following the music over a wall of album covers" width="1600" height="1001"></figure>
+</div>
+<figure class="shot"><img src="img/pc-now-playing.jpg" alt="MediaVerse Studio Now Playing on Windows: album art, song details, and time-synced lyrics gliding over a living wall of album covers" width="1600" height="1001" fetchpriority="high"></figure>
+</section>
+</div>
+
+<div class="band band-zune">
+<section class="wrap" aria-labelledby="zune-spirit-title">
+<p class="verb">The Zune spirit, modernized</p>
+<h2 id="zune-spirit-title">Everything you loved about Zune Desktop &amp; Zune HD—built for today</h2>
+<p class="lead">Streaming apps turned albums into disposable thumbnails. MediaVerse Studio brings back the joy of owning a curated collection, with modern audio formats, lossless CD ripping, and multi-room sync.</p>
+<div class="facts four zune-grid">
+<div><h3>Living cover-art wall</h3><p>Your own album covers turn slowly behind Now Playing and wash the player in colors pulled straight from the artwork.</p></div>
+<div><h3>Wireless Wi-Fi sync</h3><p>Pick artists, albums, or playlists on Android and sync wirelessly from your Windows PC or Jellyfin server—no cables, no cloud subscriptions.</p></div>
+<div><h3>Quickplay &amp; Feeling Lucky</h3><p>Pinned albums, new arrivals, recent spins, and a spinning album-cover jukebox that rediscovers forgotten gems in your collection.</p></div>
+<div><h3>Clean, album-first browsing</h3><p>Bold lowercase typography, crisp square covers, synced lyrics on every screen, and zero algorithmic noise.</p></div>
+</div>
+<p><a class="more" href="zune-alternative.html">See how MediaVerse Studio compares to Zune Desktop &amp; Zune HD →</a></p>
+<figure class="shot" style="margin-top:24px"><img src="img/pc-home.jpg" alt="MediaVerse Studio Home Quickplay on Windows: centered Favorites with album art, Feeling Lucky Spin wheel, and 3-column New and History shelves" width="1600" height="1001" loading="lazy" decoding="async"></figure>
 </section>
 </div>
 
 <div class="band band-paper">
 <section class="wrap row" aria-labelledby="organize-title">
 <div class="words">
-<p class="verb">Organize</p>
-<h2 id="organize-title">A library that is easy to live with</h2>
-<p>Point it at your music folder, on this computer or a network drive, and browse it like a record shelf.</p>
+<p class="verb">Organize &amp; Rip</p>
+<h2 id="organize-title">A library built like a record shelf</h2>
+<p>Point MediaVerse Studio at your music folder—local or on a network drive—and browse by artwork first. Browsing and playback never alter a single file.</p>
 <ul>
-<li>Artists, albums and playlists with your covers up front, one search box and an A to Z bar</li>
-<li>Playlists you drag into order, and smart playlists that follow rules you set</li>
-<li>Rename and refile the whole library to one naming rule: preview first, undo after</li>
-<li>Rip your CDs into it, checked for accuracy track by track</li>
+<li><strong>Artists, albums, and playlists</strong> with covers up front, instant search, and an A–Z jump bar</li>
+<li><strong>Drag-to-order and smart rule playlists</strong> with standard XSPF, JSPF, and M3U8 import/export</li>
+<li><strong>Verified CD ripping</strong> checked track-by-track against AccurateRip, with optional lossless FLAC archives and LAME V0/320 MP3s</li>
+<li><strong>Safe library renaming:</strong> preview every move first, keep covers and lyrics attached, and undo anytime</li>
 </ul>
-<a class="more" href="windows.html#organize">How organizing works →</a>
+<a class="more" href="windows.html#organize">Explore the Windows studio →</a>
 </div>
-<figure class="shot"><img src="img/pc-artist.jpg" alt="An artist page on Windows: each album's cover beside its songs in a table" width="1600" height="1001" loading="lazy"></figure>
+<figure class="shot"><img src="img/pc-albums.jpg" alt="Browsing albums in MediaVerse Studio on Windows with cover art and an A to Z jump bar" width="1600" height="1001" loading="lazy" decoding="async"></figure>
 </section>
 </div>
 
 <div class="band band-plum">
 <section class="wrap row flip" aria-labelledby="fix-title">
 <div class="words">
-<p class="verb">Fix</p>
-<h2 id="fix-title">Put right what the years left behind</h2>
-<p>Missing years, "Track 01", blurry covers and songs with no words. You see each tag change before it is written.</p>
+<p class="verb">Fix &amp; Sync Lyrics</p>
+<h2 id="fix-title">Rescue what years of ripping left behind</h2>
+<p>Missing years, "Track 01", blurry art, silent skips, and untimed lyrics. Review every change side-by-side before anything is saved.</p>
 <ul>
-<li>Find the real release and repair names, numbers, years and genres, with undo</li>
-<li>Put a properly sized cover inside every song, so it shows on every player</li>
-<li>Find lyrics, and let the Lyric AI on your own computer time them to the singing</li>
-<li>Catch clicks, dropouts and silent songs, and keep a list of discs to rip again</li>
+<li><strong>Accurate metadata repair</strong> from MusicBrainz, Discogs, AcoustID audio fingerprinting, iTunes, and Deezer—with batch undo</li>
+<li><strong>Clean embedded artwork</strong> inside every MP3, FLAC, M4A, OGG, and Opus file, plus back covers and free Wikimedia artist photos</li>
+<li><strong>Local AI lyric timing</strong> that runs privately on your own PC to sync words to the singing, paired with LRCLIB lookup</li>
+<li><strong>Audio defect scanning</strong> to spot clicks, dropouts, and silent tracks, plus ReplayGain volume levelling at -18 LUFS</li>
 </ul>
-<a class="more" href="windows.html#fix">How fixing works →</a>
+<a class="more" href="windows.html#fix">See the repair &amp; Lyric AI tools →</a>
 </div>
-<figure class="shot"><img src="img/pc-lyrics-editor.jpg" alt="The lyrics editor on Windows, with its own playback controls and a time beside every line" width="1600" height="1001" loading="lazy"></figure>
+<figure class="shot"><img src="img/pc-artwork.jpg" alt="The Artwork and library review tools on Windows, checking embedded covers and artist photos across the library" width="1600" height="1001" loading="lazy" decoding="async"></figure>
 </section>
 </div>
 
 <div class="band band-teal">
 <section class="wrap" aria-labelledby="share-title">
-<p class="verb">Share</p>
-<h2 id="share-title">One library for the whole house</h2>
-<p class="lead">The Windows program is all you need to share your music at home. A Jellyfin server is optional: add one and your music stays within reach when the computer is off.</p>
+<p class="verb">Share &amp; Sync</p>
+<h2 id="share-title">One library, every screen in your house</h2>
+<p class="lead">Your Windows PC is all you need to share and sync across your home network. Add an optional <a href="jellyfin.html">Jellyfin server</a> and your collection stays reachable even when the PC is asleep.</p>
 <div class="house">
-<div class="node"><b>Jellyfin server</b><span>Optional. An always-on home for music, playlists and flagged songs</span></div>
+<div class="node"><b>Jellyfin server</b><span>Optional. Always-on hub for music, playlists, profiles, and flags</span></div>
 <div class="link">kept in step</div>
-<div class="node main"><b>Your computer</b><span>MediaVerse Studio<br>organize · fix · rip · play</span></div>
+<div class="node main"><b>Your computer</b><span>MediaVerse Studio<br>rip · organize · fix · play</span></div>
 <div class="links"><div class="link">Wi-Fi sync</div><div class="link">streams</div><div class="link">casts</div></div>
 <div class="stack">
-<div class="node"><b>Android phones</b><span>Keep chosen music, play it anywhere, send new albums home</span></div>
-<div class="node"><b>Samsung TVs</b><span>Browse and play with the remote, lyrics on the big screen</span></div>
-<div class="node"><b>Speakers and Cast</b><span>Chromecast, Google TV and DLNA devices</span></div>
+<div class="node"><b>Android &amp; Android Auto</b><span>Keep chosen albums offline, play anywhere, send new albums home</span></div>
+<div class="node"><b>Samsung Smart TVs</b><span>Remote-friendly living-room jukebox with big lyrics &amp; cover wall</span></div>
+<div class="node"><b>Speakers &amp; Cast</b><span>Chromecast, Google TV, and DLNA speakers with TLS security</span></div>
 </div>
 </div>
-<p class="note">Phones and TVs can use the Jellyfin server directly as well. Sharing stays on your home network.</p>
+<p class="note">Phones and TVs can also connect directly to Jellyfin. All sharing stays strictly on your home network.</p>
 <div class="facts four">
-<div><h3>Favorites and playlists travel</h3><p>Phones keep favorites, flagged songs and playlists in step both ways, with your computer or your Jellyfin server.</p></div>
-<div><h3>Flag it where you hear it</h3><p>Something sounds wrong in the car or on the TV? Flag it, and it waits for you at the computer to be fixed.</p></div>
-<div><h3>New music finds its way home</h3><p>An album bought on a phone can be sent to an incoming folder on your computer, ready to look over. <span class="tag">new</span></p></div>
-<div><h3>Room for everyone</h3><p>Each person can have their own favorites and playlists on the TV and on phones using Jellyfin. Profiles in the Windows program are next. <span class="tag">new</span></p></div>
+<div><h3>Two-way favorites &amp; playlists</h3><p>Favorites, playlists, and flagged songs stay in step automatically between your phone, TV, PC, and Jellyfin.</p></div>
+<div><h3>Flag issues from the couch or car</h3><p>Hear a skip or wrong tag while driving or watching TV? Tap Flag and it waits in your PC review queue.</p></div>
+<div><h3>Bring new purchases home</h3><p>Bought an album on your phone? Send it straight to your PC's incoming folder without plugging in a cable. <span class="tag">new</span></p></div>
+<div><h3>Multi-person profiles</h3><p>Everyone in the house gets their own favorites and playlists on TV and Jellyfin phones; Windows profiles are next. <span class="tag">new</span></p></div>
 </div>
 </section>
 </div>
 
 <div id="devices" class="band band-paper">
 <section class="wrap" aria-labelledby="devices-title">
-<h2 id="devices-title">Take a closer look</h2>
-<p class="lead">Screens from version 0.9.1, showing a made-up library: every artist, album, cover and lyric was invented for these pictures.</p>
+<p class="verb">Every device</p>
+<h2 id="devices-title">One cohesive experience, tuned for each screen</h2>
+<p class="lead">Screens below feature a fictional demo library (every artist, album cover, and lyric invented for demonstration).</p>
 <div class="cards">
 <a class="card half" href="windows.html">
-<div class="picture" style="background-image:url(img/pc-albums.jpg)"></div>
-<div class="body"><span class="pill">Public beta</span><h3>Windows PC</h3><p>The full studio: rip, organize, fix, play, share and cast.</p><span class="go">Windows in depth →</span></div>
+<div class="picture" style="background-image:url(img/pc-artist.jpg)"></div>
+<div class="body"><span class="pill">Public beta 0.9.3</span><h3>Windows 11 PC</h3><p>The complete studio: rip CDs, repair tags and artwork, time lyrics locally, play, sync, and cast.</p><span class="go">Windows in depth →</span></div>
 </a>
 <a class="card half" href="android.html">
-<div class="picture phones-picture"><img src="img/phone-albums.jpg" alt="" loading="lazy"><img src="img/phone-lyrics.jpg" alt="" loading="lazy"><img src="img/phone-sync.jpg" alt="" loading="lazy"></div>
-<div class="body"><span class="pill">Public beta</span><h3>Android</h3><p>Your music on the phone and in Android Auto, in step with home.</p><span class="go">Android in depth →</span></div>
+<div class="picture phones-picture"><img src="img/phone-albums.jpg" alt="" loading="lazy" decoding="async"><img src="img/phone-lyrics.jpg" alt="" loading="lazy" decoding="async"><img src="img/phone-sync.jpg" alt="" loading="lazy" decoding="async"></div>
+<div class="body"><span class="pill beta-badge">Google Play closed test open</span><h3>Android &amp; Android Auto</h3><p>Zune HD spirit in your pocket: offline playback, synced lyrics, per-device EQ, and wireless home sync.</p><span class="go">Android in depth →</span></div>
 </a>
 <a class="card" href="tv.html">
 <div class="picture" style="background-image:url(img/tv-now-playing.jpg)"></div>
-<div class="body"><span class="pill">Samsung TV · v0.9.4 in store review</span><h3>Smart TVs</h3><p>A player made for the remote, with lyrics and a wall of covers.</p><span class="go">TV in depth →</span></div>
+<div class="body"><span class="pill">Samsung TV v0.9.4 in store review</span><h3>Samsung Smart TVs</h3><p>Built for the remote: big artwork, couch-readable lyrics, built-in offline sample music, and OLED care.</p><span class="go">TV in depth →</span></div>
 </a>
 <a class="card" href="jellyfin.html">
-<div class="picture words-only hub">+ Jellyfin</div>
-<div class="body"><span class="pill">Built in · optional</span><h3>Jellyfin</h3><p>Use your own media server as the shared hub, or as the library.</p><span class="go">Jellyfin in depth →</span></div>
+<div class="picture words-only hub">+ jellyfin</div>
+<div class="body"><span class="pill">Built in · optional</span><h3>Jellyfin</h3><p>Pair with your self-hosted Jellyfin server via Quick Connect as an always-on home music hub.</p><span class="go">Jellyfin in depth →</span></div>
 </a>
 <a class="card" href="linux.html">
 <div class="picture words-only">linux</div>
-<div class="body"><span class="pill soon">In development · no public download yet</span><h3>Linux PC</h3><p>The aim: the Windows program, feature for feature.</p><span class="go">The Linux plan →</span></div>
+<div class="body"><span class="pill soon">Early test build</span><h3>Linux PC</h3><p>In development to match Windows feature-for-feature. Linux testers welcome.</p><span class="go">The Linux plan →</span></div>
 </a>
-</div>
-</section>
-</div>
-
-<div class="band band-sunset">
-<section class="wrap" aria-labelledby="yours-title">
-<h2 id="yours-title">Free, and your music stays yours</h2>
-<div class="facts four">
-<div><h3>Free, all of it</h3><p>No paid edition, adverts or account. Open source under the GPL, so it stays that way.</p></div>
-<div><h3>On your own devices</h3><p>Your library lives at home. Online lookups happen for the features you use, and nothing is tracked. <a href="privacy.html">Privacy</a></p></div>
-<div><h3>Nothing locked in</h3><p>Ordinary files, standard tags and playlists that other players read.</p></div>
-<div><h3>Careful with your files</h3><p>Tag, cover, lyrics and renaming changes are yours to approve, and most have an undo.</p></div>
 </div>
 </section>
 </div>
 
 <div class="band band-night">
 <section class="wrap" aria-labelledby="beta-title">
-<div class="callout">
-<h2 id="beta-title">Help us test it</h2>
-<p>MediaVerse Studio is a beta: it works on real computers, phones and TVs, and has not yet been used by many people. Back up your music before using the tools that change files, then tell us what you find.</p>
-<p><b>Latest updates (0.9.3 / 0.9.4):</b> Samsung Smart TV <b>v0.9.4</b> submitted for Samsung TV App Store review (2022–2026 Tizen 6.5–10.0 TVs, built-in offline sample library, long-track memory protection, and circular transport controls), alongside Windows/Android 0.9.3 with guided setup, -18 LUFS ReplayGain levelling, Android synced lyrics &amp; Google Play closed testing, and verified Cast TLS security.</p>
-<p class="cta"><a class="button" href="download.html">Download 0.9.3</a><a class="button ghost" href="https://github.com/MediaVerseStudio/MediaVerse-Studio/issues/new/choose">Report a problem or ask</a><a class="button ghost" href="roadmap.html">Where it is going</a></p>
+<div class="beta-mission">
+<div>
+<p class="verb">Help bring it to the stores</p>
+<h2 id="beta-title">Be one of our founding beta testers</h2>
+<p>MediaVerse Studio is a free, open-source passion project—and right now testers make the difference between staying a side project and launching on <strong>Google Play</strong>, the <strong>Samsung TV App Store</strong>, and the <strong>Microsoft Store</strong>.</p>
+<p class="why"><strong>Why your help matters right now:</strong> Google requires new developer accounts to run a 14-day closed test with at least <strong>12 Android testers</strong> before an app can be published publicly on Google Play. Samsung TV v0.9.4 is already in certification review, and SignPath Foundation code signing for Windows is underway.</p>
+<p class="cta"><a class="button zune" href="beta.html">Join the beta mission</a><a class="button ghost" href="download.html">Download 0.9.3 directly</a><a class="button ghost" href="roadmap.html">See the roadmap</a></p>
+</div>
+<ol class="beta-steps">
+<li><span class="beta-step-num">1</span><div><b>Safe 2-minute first run</b><span>Install on Windows 11 or Android and listen to your library read-only—nothing alters your files until you ask.</span></div></li>
+<li><span class="beta-step-num">2</span><div><b>Opt in to Android Closed Testing</b><span>Use the Android app now and then over 14 days to help unlock Google Play &amp; Android Auto for everyone.</span></div></li>
+<li><span class="beta-step-num">3</span><div><b>Shape what ships next</b><span>Zero telemetry is collected. Tell us in your own words on GitHub what feels great and what needs polish.</span></div></li>
+</ol>
 </div>
 </section>
 </div>
 </main>
 
 <footer class="foot"><div class="wrap">
-<p>MediaVerse Studio is free software under the GNU GPL, version 3 or later. No ads, no tracking. Screenshots show an invented demo library.</p>
-<p><a href="https://github.com/MediaVerseStudio/MediaVerse-Studio">Source on GitHub</a> · <a href="download.html">Download</a> · <a href="privacy.html">Privacy</a> · <a href="support.html">Support</a> · <a href="https://github.com/MediaVerseStudio/MediaVerse-Studio/issues">Questions and problems</a></p>
-</div></footer>
+<p>MediaVerse Studio is free software under the GNU GPLv3+. No ads, no accounts, no tracking.</p>
+<p><a href="beta.html">Join Beta</a> · <a href="zune-alternative.html">Zune Legacy</a> · <a href="compare.html">Compare</a> · <a href="download.html">Download</a> · <a href="roadmap.html">Roadmap</a> · <a href="linux.html">Linux</a> · <a href="privacy.html">Privacy</a> · <a href="support.html">Support</a> · <a href="https://github.com/MediaVerseStudio/MediaVerse-Studio">GitHub</a></p>
+<div class="foot-theme" aria-label="Site theme"><span>Theme:</span><span class="theme-dots" data-theme-dots="compact"></span></div></div></footer>
 <script>
 // Old links to sections that now have pages of their own.
 (function () {
-  var moved = { beta: "roadmap.html#beta", status: "roadmap.html", compare: "windows.html#compare", rip: "windows.html#rip", fix: "windows.html#fix", find: "windows.html#fix", play: "windows.html#play", watch: "tv.html", connect: "jellyfin.html", carry: "android.html", cast: "windows.html#share", care: "windows.html#fix", see: "#devices", features: "#devices" };
+  var moved = { beta: "beta.html", status: "roadmap.html", compare: "compare.html", rip: "windows.html#rip", fix: "windows.html#fix", find: "windows.html#fix", play: "windows.html#play", watch: "tv.html", connect: "jellyfin.html", carry: "android.html", cast: "windows.html#share", care: "windows.html#fix", see: "#devices", features: "#devices" };
   var to = moved[location.hash.slice(1)];
   if (to) location.replace(to);
 })();

@@ -11,9 +11,9 @@
      computer on the home network. No analytics, nothing stored. -->
 <script src="https://www.gstatic.com/cast/sdk/libs/caf_receiver/v3/cast_receiver_framework.js"></script>
 <style>
-  :root { --accent: #e88647; --accent-rgb: 232, 134, 71; --ink: #f4ece5; --dim: #b9aea6; }
+  :root { --accent: #00b8f0; --accent-2: #aa5cc3; --accent-rgb: 0, 184, 240; --ink: #f2f5fa; --dim: #aeb7c8; }
   * { box-sizing: border-box; }
-  html, body { margin: 0; height: 100%; background: #050404; color: var(--ink); overflow: hidden; font-family: "Google Sans", Roboto, "Segoe UI", sans-serif; }
+  html, body { margin: 0; height: 100%; background: #06070b; color: var(--ink); overflow: hidden; font-family: "Google Sans", Roboto, "Segoe UI", sans-serif; }
   /* Google's player plays the music; its own screen is not shown. */
   cast-media-player { position: absolute; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
   /* Light on a Chromecast's small graphics chip (as in the TV app, D66): the cover is drawn once into a tiny canvas that the
@@ -26,14 +26,14 @@
   /* The whole layout drifts a few pixels over many minutes (burn-in care, as in the TV app). */
   #stage { position: absolute; inset: 0; display: grid; grid-template-columns: 34vw 1fr; gap: 5vw; align-items: center; padding: 8vh 7vw; animation: drift 900s linear infinite; }
   @keyframes drift { 0% { transform: translate(0, 0); } 25% { transform: translate(14px, -8px); } 50% { transform: translate(-6px, -14px); } 75% { transform: translate(-14px, 6px); } 100% { transform: translate(0, 0); } }
-  #cover { width: 34vw; aspect-ratio: 1; object-fit: cover; background: #120d0a; box-shadow: 0 20px 60px rgba(0, 0, 0, 0.7); }
+  #cover { width: 34vw; aspect-ratio: 1; object-fit: cover; background: #0e1017; box-shadow: 0 20px 60px rgba(0, 0, 0, 0.7); }
   #cover[hidden] { display: block; visibility: hidden; }
   #words { min-width: 0; }
   #artist { margin: 0; font-size: 2.2vw; color: var(--dim); text-transform: uppercase; letter-spacing: 0.08em; }
   #title { margin: 0.4vh 0 0; font-size: 4.2vw; font-weight: 500; line-height: 1.1; color: var(--accent); overflow-wrap: anywhere; }
   #album { margin: 1vh 0 0; font-size: 1.8vw; color: var(--dim); }
   #bar { margin-top: 3vh; height: 0.6vh; background: rgba(255, 255, 255, 0.12); }
-  #bar i { display: block; height: 100%; width: 100%; background: var(--accent); transform: scaleX(0); transform-origin: left; transition: transform 0.9s linear; }
+  #bar i { display: block; height: 100%; width: 100%; background: linear-gradient(90deg, var(--accent), var(--accent-2)); transform: scaleX(0); transform-origin: left; transition: transform 0.9s linear; }
   #times { display: flex; justify-content: space-between; margin-top: 0.8vh; font-size: 1.3vw; color: var(--dim); }
   #lyrics { margin-top: 4vh; height: 30vh; overflow: hidden; position: relative; font-size: 2.1vw; line-height: 1.5; mask-image: linear-gradient(transparent, #000 12%, #000 88%, transparent); -webkit-mask-image: linear-gradient(transparent, #000 12%, #000 88%, transparent); }
   #lines { position: absolute; left: 0; right: 0; top: 0; transition: transform 0.7s ease-out; }
@@ -42,8 +42,9 @@
   #lines p.now { color: var(--ink); }
   #lines p.past { opacity: 0.5; }
   #idle { position: absolute; inset: 0; display: grid; place-items: center; text-align: center; color: var(--dim); font-size: 2vw; }
+  #idle svg { width: 7.5vw; height: 7.5vw; margin: 0 auto 2vh; display: block; }
   #idle strong { display: block; color: var(--ink); font-size: 3.5vw; font-weight: 500; letter-spacing: 0.04em; }
-  #idle span { color: var(--accent); }
+  #idle span { background: linear-gradient(135deg, var(--accent), var(--accent-2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
   .is-playing #idle { display: none; }
   body:not(.is-playing) #stage { display: none; }
   #paused { position: absolute; top: 6vh; right: 7vw; font-size: 1.4vw; color: var(--dim); letter-spacing: 0.1em; text-transform: uppercase; }
@@ -54,7 +55,7 @@
 <cast-media-player></cast-media-player>
 <canvas id="backdrop" width="32" height="18"></canvas>
 <div id="glow"></div>
-<div id="idle"><p><strong>Media<span>Verse</span> Studio</strong>Ready to play from your computer</p></div>
+<div id="idle"><div><svg viewBox="0 0 256 256" fill="none" aria-hidden="true"><defs><linearGradient id="cast-prism" x1="40" y1="36" x2="226" y2="218" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="var(--accent, #00b8f0)"/><stop offset="100%" stop-color="var(--accent-2, #aa5cc3)"/></linearGradient></defs><polygon points="44,72 78,32 224,128 78,224 44,184" stroke="url(#cast-prism)" stroke-width="12.5" stroke-linejoin="round"/><polygon points="94,80 176,128 94,176" stroke="url(#cast-prism)" stroke-width="12.5" stroke-linejoin="round"/><path d="M78 32 L94 80 M44 72 L94 80 M44 184 L94 176 M78 224 L94 176 M176 128 L224 128" stroke="url(#cast-prism)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></svg><p><strong>Media<span>Verse</span> Studio</strong>Ready to play from your computer</p></div></div>
 <div id="stage">
   <img id="cover" alt="" hidden>
   <div id="words">
@@ -154,7 +155,7 @@
   }
 
   function setAccent(rgb) {
-    const value = rgb || [232, 134, 71];
+    const value = rgb || [0, 184, 240];
     document.documentElement.style.setProperty("--accent", `rgb(${value.join(",")})`);
     document.documentElement.style.setProperty("--accent-rgb", value.join(", "));
   }
