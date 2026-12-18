@@ -11,7 +11,7 @@
      computer on the home network. No analytics, nothing stored. -->
 <script src="https://www.gstatic.com/cast/sdk/libs/caf_receiver/v3/cast_receiver_framework.js"></script>
 <style>
-  :root { --accent: #00b8f0; --accent-2: #aa5cc3; --accent-rgb: 0, 184, 240; --ink: #f2f5fa; --dim: #aeb7c8; }
+  :root { --accent: #ff1e8e; --accent-2: #ff7a00; --accent-rgb: 0, 184, 240; --ink: #f2f5fa; --dim: #aeb7c8; }
   * { box-sizing: border-box; }
   html, body { margin: 0; height: 100%; background: #06070b; color: var(--ink); overflow: hidden; font-family: "Google Sans", Roboto, "Segoe UI", sans-serif; }
   /* Google's player plays the music; its own screen is not shown. */
@@ -55,7 +55,7 @@
 <cast-media-player></cast-media-player>
 <canvas id="backdrop" width="32" height="18"></canvas>
 <div id="glow"></div>
-<div id="idle"><div><svg viewBox="0 0 256 256" fill="none" aria-hidden="true"><defs><linearGradient id="cast-prism" x1="40" y1="36" x2="226" y2="218" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="var(--accent, #00b8f0)"/><stop offset="100%" stop-color="var(--accent-2, #aa5cc3)"/></linearGradient></defs><polygon points="44,72 78,32 224,128 78,224 44,184" stroke="url(#cast-prism)" stroke-width="12.5" stroke-linejoin="round"/><polygon points="94,80 176,128 94,176" stroke="url(#cast-prism)" stroke-width="12.5" stroke-linejoin="round"/><path d="M78 32 L94 80 M44 72 L94 80 M44 184 L94 176 M78 224 L94 176 M176 128 L224 128" stroke="url(#cast-prism)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></svg><p><strong>Media<span>Verse</span> Studio</strong>Ready to play from your computer</p></div></div>
+<div id="idle"><div><svg viewBox="0 0 256 256" fill="none" aria-hidden="true"><defs><linearGradient id="cast-prism" x1="40" y1="36" x2="226" y2="218" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="var(--accent, #ff1e8e)"/><stop offset="100%" stop-color="var(--accent-2, #ff7a00)"/></linearGradient></defs><polygon points="44,72 78,32 224,128 78,224 44,184" stroke="url(#cast-prism)" stroke-width="12.5" stroke-linejoin="round"/><polygon points="94,80 176,128 94,176" stroke="url(#cast-prism)" stroke-width="12.5" stroke-linejoin="round"/><path d="M78 32 L94 80 M44 72 L94 80 M44 184 L94 176 M78 224 L94 176 M176 128 L224 128" stroke="url(#cast-prism)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></svg><p><strong>Media<span>Verse</span> Studio</strong>Ready to play from your computer</p></div></div>
 <div id="stage">
   <img id="cover" alt="" hidden>
   <div id="words">
@@ -155,7 +155,7 @@
   }
 
   function setAccent(rgb) {
-    const value = rgb || [0, 184, 240];
+    const value = rgb || [255, 30, 142];
     document.documentElement.style.setProperty("--accent", `rgb(${value.join(",")})`);
     document.documentElement.style.setProperty("--accent-rgb", value.join(", "));
   }

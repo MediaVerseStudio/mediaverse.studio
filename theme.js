@@ -2,8 +2,8 @@
    so visitors can test live customization directly on mediaverse.studio (zero tracking, localStorage only). */
 (() => {
   const THEMES = [
-    { name: "Jellyfin Prism", a1: "#00b8f0", a2: "#aa5cc3" },
     { name: "Zune Pulse", a1: "#ff1e8e", a2: "#ff7a00" },
+    { name: "Jellyfin Prism", a1: "#00b8f0", a2: "#aa5cc3" },
     { name: "Industrial Steel", a1: "#9aa6b8", a2: "#f59e0b" },
     { name: "Brushed Silver", a1: "#eef2f7", a2: "#8a96a8" },
     { name: "Solar Flare", a1: "#ff5e00", a2: "#ff007a" },
