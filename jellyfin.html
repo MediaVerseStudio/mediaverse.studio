@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Jellyfin Music Client &amp; Setup Guide (NAS &amp; PC) · MediaVerse Studio</title>
-<meta name="description" content="Use MediaVerse Studio as a Zune-inspired Jellyfin music client on Windows 11, Linux, Android (with offline Wi-Fi sync), Google TV, and Samsung Smart TVs. Includes a dead-simple guide to installing Jellyfin on a NAS or personal computer.">
+<meta name="description" content="Use MediaVerse Studio as a Zune-inspired Jellyfin music client on Windows 11, Linux, Android (with offline Wi-Fi sync), Google TV, and Samsung Smart TVs. Includes a step-by-step guide to installing Jellyfin on a NAS or personal computer.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="MediaVerse Studio">
 <meta property="og:url" content="https://mediaverse.studio/jellyfin.html">
@@ -30,99 +30,100 @@
 <main>
 <div class="band band-teal">
 <section class="wrap" aria-labelledby="jf-title">
-<p class="verb">Jellyfin integration</p>
+<p class="verb">Optional Jellyfin integration</p>
 <h1 id="jf-title">Better with a server, fine without one.</h1>
-<p class="lead"><a href="https://jellyfin.org/">Jellyfin</a> is a free media server you run at home. MediaVerse Studio works completely without it. Add it, and your music, playlists and flagged songs have a home that stays on when your computer is off.</p>
-<p class="cta"><a class="button zune" href="#setup">Step-by-step Jellyfin setup guide (NAS &amp; PC)</a><a class="button ghost" href="download.html">Download MediaVerse Studio</a></p>
+<p class="lead"><a href="https://jellyfin.org/" target="_blank" rel="noopener noreferrer">Jellyfin</a> is a free, independent open-source media server you run at home. MediaVerse Studio works completely without it—add Jellyfin when you want your music, playlists, and flagged songs available 24/7 even while your computer is off.</p>
+<p class="cta"><a class="button jellyfin" href="#setup">Step-by-step Jellyfin setup guide (NAS &amp; PC)</a><a class="button ghost" href="https://jellyfin.org/" target="_blank" rel="noopener noreferrer">Visit jellyfin.org ↗</a><a class="button ghost" href="download.html">Download MediaVerse Studio</a></p>
 <div class="house">
-<div class="node"><b>Computer</b><span>Edits and rips the files; brings playlists and flags into step</span></div>
-<div class="link">both ways</div>
-<div class="node main"><b>Your Jellyfin server</b><span>music · playlists<br>flagged songs · profiles</span></div>
-<div class="links"><div class="link">keeps music</div><div class="link">streams</div></div>
+<div class="node"><b>Your Computer (Windows &amp; Linux)</b><span>Rips CDs, repairs tags &amp; lyrics, and keeps playlists and flags in step</span></div>
+<div class="link">⇄ both ways</div>
+<div class="node main"><b>Your Jellyfin Server</b><span>music · playlists<br>flagged songs · profiles</span></div>
+<div class="links"><div class="link">⇄ syncs offline</div><div class="link">→ streams live</div></div>
 <div class="stack">
-<div class="node"><b>Android phones</b><span>Keep chosen music; favorites, flags and playlists both ways</span></div>
-<div class="node"><b>Smart TVs</b><span>Browse and play from the server (Samsung &amp; Google TV)</span></div>
+<div class="node"><b>Android Phones &amp; Auto</b><span>Keep chosen albums offline; favorites, flags, and playlists sync both ways</span></div>
+<div class="node"><b>Smart TVs</b><span>Browse and play from the server (Samsung Tizen &amp; Google TV)</span></div>
 </div>
 </div>
-<p class="note">Sign in on each device with Jellyfin&rsquo;s Quick Connect code. The apps talk only to a server at a home-network address.</p>
+<p class="note">Sign in on each device with Jellyfin&rsquo;s 6-digit Quick Connect code. MediaVerse Studio connects only to a Jellyfin server on your home network.</p>
 </section>
 </div>
 
 <div class="band band-paper">
 <section class="wrap" aria-labelledby="pc-title">
-<p class="verb">On the computer</p>
-<h2 id="pc-title">Two ways to use it</h2>
+<p class="verb">On your computer</p>
+<h2 id="pc-title">Two ways to connect</h2>
 <div class="facts">
-<div><h3>Share the server&rsquo;s folder <span class="tag">recommended</span></h3><p>Make the server&rsquo;s music share your music folder. Ripping, tag repair, covers, lyrics and organizing all work, and the server can be asked to rescan after you save.</p></div>
-<div><h3>The server alone <span class="tag">in testing</span></h3><p>Use the server as the whole library, with no folder. You can play and cast; tools that change files are hidden, because Jellyfin does not let other programs change them.</p></div>
-<div><h3>Finding the server</h3><p>A helper looks for servers on your network, checks that a TV could sign in and that the firewall lets it through, and walks you through the setup.</p></div>
+<div><h3>Share the server&rsquo;s folder <span class="tag">recommended</span></h3><p>Point MediaVerse Studio at the same music folder your Jellyfin server reads (local folder or NAS share). CD ripping, tag repair, covers, lyrics, and organizing all work, and MediaVerse Studio can ask Jellyfin to rescan after you save.</p></div>
+<div><h3>The server alone <span class="tag">in testing</span></h3><p>Use Jellyfin as your whole library without mounting a folder. You can browse, play, and cast; file-editing tools stay hidden because Jellyfin does not let outside apps modify your audio files.</p></div>
+<div><h3>Automatic network helper</h3><p>In <b>Settings &gt; Jellyfin</b>, a built-in helper scans your home network for Jellyfin servers, checks firewall reachability for TVs and phones, and walks you through Quick Connect.</p></div>
 </div>
 </section>
 </div>
 
 <div class="band band-plum">
 <section class="wrap" aria-labelledby="shared-title">
-<p class="verb">Shared</p>
+<p class="verb">Shared across screens</p>
 <h2 id="shared-title">What stays in step</h2>
 <div class="facts">
-<div><h3>Playlists</h3><p>Playlists made on the computer or a phone appear on the server and on the TV, and changes on either side are merged. A song is only removed if both sides had it and one took it out.</p></div>
-<div><h3>Flagged songs</h3><p>Flag a song on the TV or phone; it goes to a &ldquo;Problem tracks&rdquo; list on the server and onto the computer&rsquo;s review page.</p></div>
-<div><h3>Music on the phone</h3><p>Choose artists, albums, playlists or everything. Edits made on the server come down; <a href="android.html#sync">see how syncing works</a>.</p></div>
-<div><h3>Favorites</h3><p>Phones and TVs signed in to the server keep each person&rsquo;s favorites with it. The computer does not yet.</p></div>
-<div><h3>Profiles <span class="tag">new</span></h3><p>Each person gets their own favorites and playlists on the TV and phone. A profile is a Jellyfin user with no password, so anyone on your home network can pick it; remote access is switched off for it. This design will change.</p></div>
-<div><h3>Sending music <span class="tag">test</span></h3><p>With our MediaVerse Sync plugin, a phone can send new albums to a folder on the server to be looked over. The plugin is a test version and is not offered for download yet.</p></div>
+<div><h3>Playlists</h3><p>Playlists created on your PC or phone appear on Jellyfin and on Smart TVs, and edits on either side merge safely. A song is only removed when both sides had it and one took it out.</p></div>
+<div><h3>Flagged songs</h3><p>Flag a bad track from your TV or car; it lands in a &ldquo;Problem tracks&rdquo; playlist on Jellyfin and waits in your PC&rsquo;s Review queue.</p></div>
+<div><h3>Offline music on Android</h3><p>Choose artists, albums, playlists, or your whole library. Updated tags and covers on the server come down automatically; <a href="android.html#sync">see how syncing works</a>.</p></div>
+<div><h3>Favorites</h3><p>Phones and TVs signed in to Jellyfin keep each person&rsquo;s favorites synced with the server.</p></div>
+<div><h3>Household profiles <span class="tag">new</span></h3><p>Each person gets their own favorites and playlists on TV and phone using local Jellyfin users with remote access switched off.</p></div>
+<div><h3>Sending new music <span class="tag">test</span></h3><p>With our optional MediaVerse Sync plugin, a phone can send newly purchased albums to an incoming folder on the server to review on your PC.</p></div>
 </div>
-<p class="note">Built and tried with Jellyfin 10.10 / 12.x. Back up your server before trying new features on it.</p>
+<p class="note">Tested with Jellyfin 10.10+. Always keep a backup of your music and server configuration before trying new beta features.</p>
 </section>
 </div>
 
-<div class="band band-night" id="setup">
+<div class="band band-night jellyfin-theme" id="setup">
 <section class="wrap" aria-labelledby="setup-title">
-<p class="verb">Step-by-step setup guide</p>
+<p class="verb">Independent open-source project · Jellyfin setup guide</p>
 <h2 id="setup-title">How to set up Jellyfin (on a NAS or your own computer)</h2>
-<p class="lead">Never run a media server before? It takes about 5 minutes and is 100% free. Remember: <strong>Jellyfin is completely optional</strong>—MediaVerse Studio on your PC already shares directly with your phone and TV over Wi-Fi. Add Jellyfin when you want your music available 24/7 even while your PC is asleep.</p>
+<p class="lead"><strong>Jellyfin is its own independent, volunteer-built open-source project</strong> (not made by MediaVerse Studio). It is 100% free and takes about 5 minutes to set up on a personal computer or NAS. For full server documentation and community help, visit <a href="https://jellyfin.org/docs/" target="_blank" rel="noopener noreferrer">Jellyfin&rsquo;s official docs ↗</a>.</p>
 <nav class="guide-pills" aria-label="Choose where to run Jellyfin">
 <a href="#jf-pc">Run on a Personal Computer</a>
 <a href="#jf-nas">Run on a NAS (Synology, QNAP, TrueNAS, Unraid)</a>
 <a href="#jf-connect">Connect MediaVerse Studio</a>
+<a href="https://jellyfin.org/docs/" target="_blank" rel="noopener noreferrer">Official Jellyfin Docs ↗</a>
 </nav>
 
 <div class="guide-grid">
 <article id="jf-pc" class="guide-card">
-<span class="pill">Easiest · Windows, macOS, or Linux</span>
+<span class="pill jf-badge">Easiest · Windows, macOS, or Linux</span>
 <h3>Option 1: Run Jellyfin on a Personal Computer</h3>
 <p>Great if you have an always-on desktop, mini PC, or spare laptop on your home network.</p>
 <ol class="step-list">
-<li><span class="step-num">1</span><div><b>Download &amp; install Jellyfin Server</b><span>Go to <a href="https://jellyfin.org/downloads/server">jellyfin.org/downloads/server</a>, pick Windows, macOS, or Linux, and run the installer. (On Windows, choose <b>Basic Install</b>—it runs quietly in your system tray.)</span></div></li>
-<li><span class="step-num">2</span><div><b>Open the setup wizard in your browser</b><span>Open <code>http://localhost:8096</code> (or click the Jellyfin tray icon &rarr; <b>Open Jellyfin</b>) and create your admin username and password.</span></div></li>
+<li><span class="step-num">1</span><div><b>Download &amp; install Jellyfin Server</b><span>Go to <a href="https://jellyfin.org/downloads/server" target="_blank" rel="noopener noreferrer">jellyfin.org/downloads/server ↗</a>, pick Windows, macOS, or Linux, and run the installer. On Windows, choose <b>Basic Install</b> so it runs quietly in your system tray.</span></div></li>
+<li><span class="step-num">2</span><div><b>Open the setup wizard in your browser</b><span>Visit <code>http://localhost:8096</code> (or click the Jellyfin tray icon &rarr; <b>Open Jellyfin</b>) and create your admin username and password.</span></div></li>
 <li><span class="step-num">3</span><div><b>Add your Music folder</b><span>Click <b>Add Media Library</b>, choose Content Type: <b>Music</b>, and select the folder where your MP3/FLAC albums live. Jellyfin only reads your files; it never modifies them.</span></div></li>
 <li><span class="step-num">4</span><div><b>Turn on Quick Connect (for easy TV &amp; phone login)</b><span>In Jellyfin&rsquo;s <b>Dashboard &gt; General</b>, make sure <b>Enable Quick Connect</b> is checked, then click <b>Save</b>.</span></div></li>
 </ol>
-<div class="guide-tip"><strong>Using the same Windows PC?</strong> If Jellyfin and MediaVerse Studio run on the same computer, point both at the exact same Music folder. Make sure Windows Firewall allows Jellyfin on your <b>Private (Home)</b> network so your phone and TV can reach it.</div>
+<div class="guide-tip"><strong>Using the same Windows or Linux PC?</strong> Point both Jellyfin and MediaVerse Studio at the same Music folder, and make sure your firewall allows Jellyfin on your <b>Private (Home)</b> network so your phone and TV can reach it.</div>
 </article>
 
 <article id="jf-nas" class="guide-card">
-<span class="pill">Always-on · Low power 24/7</span>
+<span class="pill jf-badge">Always-on · Low power 24/7</span>
 <h3>Option 2: Run Jellyfin on a NAS</h3>
 <p>A NAS (Network Attached Storage) keeps your music library online around the clock using just a few watts of power.</p>
 <ol class="step-list">
 <li><span class="step-num">1</span><div><b>Install Jellyfin from your NAS app store or Docker</b><span><b>TrueNAS SCALE / Unraid:</b> Search <b>Jellyfin</b> in the built-in Apps / Community Applications catalog and click Install.<br><b>Synology / QNAP:</b> Open <b>Container Manager</b> (Docker) or Package/App Center, pull the official <code>jellyfin/jellyfin</code> image, and map port <code>8096</code>.</span></div></li>
-<li><span class="step-num">2</span><div><b>Mount your Music share into Jellyfin</b><span>Map your NAS&rsquo;s Music shared folder (for example <code>/volume1/music</code>) to <code>/music</code> inside Jellyfin. If you only want Jellyfin to stream while your PC edits tags over SMB, you can mount it read-only.</span></div></li>
+<li><span class="step-num">2</span><div><b>Mount your Music share &amp; check permissions</b><span>Map your NAS&rsquo;s Music shared folder (for example <code>/volume1/music</code>) to <code>/music</code> inside Jellyfin, and grant the Jellyfin user at least <b>Read</b> permission on that shared folder.</span></div></li>
 <li><span class="step-num">3</span><div><b>Finish the browser wizard</b><span>Visit <code>http://&lt;YOUR-NAS-IP&gt;:8096</code> from any computer on your home network, create your admin account, add the <b>Music</b> library (<code>/music</code>), and check <b>Enable Quick Connect</b> in <b>Dashboard &gt; General</b>.</span></div></li>
 <li><span class="step-num">4</span><div><b>Keep it strictly on your home network</b><span>You do <b>not</b> need to open router ports or expose your NAS to the internet—MediaVerse Studio connects directly over your home Wi-Fi/LAN.</span></div></li>
 </ol>
-<div class="guide-tip"><strong>Pro tip for PC tag editing:</strong> Map your NAS Music folder as a network drive on Windows (e.g. <code>M:\</code>) or mount it on Linux, then point MediaVerse Studio at that drive so your CD rips, synced lyrics, and cover fixes update the NAS library directly!</div>
+<div class="guide-tip"><strong>Pro tip for PC tag editing:</strong> Map your NAS Music folder as a network drive on Windows (e.g. <code>M:\</code>) or mount it on Linux, then point MediaVerse Studio at that drive so your CD rips, synced lyrics, and cover fixes update the NAS library directly.</div>
 </article>
 
 <article id="jf-connect" class="guide-card full">
-<span class="pill beta-badge">2 minutes · Zero typing passwords on a TV remote</span>
+<span class="pill jf-badge">2 minutes · Zero typing passwords on a TV remote</span>
 <h3>Step 3: Connect MediaVerse Studio to your Jellyfin server</h3>
 <ol class="step-list">
 <li><span class="step-num">1</span><div><b>On your PC (Windows or Linux)</b><span>Open <b>Settings &gt; Jellyfin</b>. MediaVerse Studio automatically scans your home network for Jellyfin, checks firewall reachability, and guides you through pairing with a 6-digit Quick Connect code.</span></div></li>
 <li><span class="step-num">2</span><div><b>On your Android Phone, Google TV, or Samsung Smart TV</b><span>Pick <b>Jellyfin server</b> on the setup screen (or in Settings), note the 6-digit code shown on screen, and approve it in your Jellyfin web dashboard under <b>Profile icon &gt; Quick Connect</b>.</span></div></li>
-<li><span class="step-num">3</span><div><b>Enjoy synced playlists, profiles &amp; offline phone sync</b><span>Your albums, synced lyrics, playlists, and flagged songs now stay in step across every screen in your house.</span></div></li>
+<li><span class="step-num">3</span><div><b>Need help with Jellyfin itself?</b><span>Because Jellyfin is its own project, their <a href="https://jellyfin.org/docs/" target="_blank" rel="noopener noreferrer">official documentation ↗</a> and <a href="https://jellyfin.org/contact/" target="_blank" rel="noopener noreferrer">community forums ↗</a> are the best place for NAS/Docker troubleshooting—and if you love Jellyfin, consider <a href="https://jellyfin.org/contribute" target="_blank" rel="noopener noreferrer">supporting their volunteers ↗</a>.</span></div></li>
 </ol>
-<p class="cta"><a class="button zune" href="download.html">Download MediaVerse Studio</a><a class="button ghost" href="https://jellyfin.org/downloads/server">Get Jellyfin Server</a><a class="button ghost" href="beta.html#quickstart">All beta setup guides</a></p>
+<p class="cta"><a class="button jellyfin" href="https://jellyfin.org/downloads/server" target="_blank" rel="noopener noreferrer">Get Jellyfin Server ↗</a><a class="button ghost" href="https://jellyfin.org/docs/" target="_blank" rel="noopener noreferrer">Jellyfin Docs &amp; Support ↗</a><a class="button ghost" href="download.html">Download MediaVerse Studio</a></p>
 </article>
 </div>
 </section>
