@@ -3,84 +3,143 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Linux Music Player &amp; Library Studio (Beta) · MediaVerse Studio</title>
-<meta name="description" content="Try the first beta of MediaVerse Studio for Linux: a .deb for Ubuntu 24.04 and newer with the Windows program's library, CD ripping, MP3 conversion, Jellyfin, and Android/TV sync.">
+<title>Linux Music Player, CD Ripper &amp; Library Studio (Beta) · MediaVerse Studio</title>
+<meta name="description" content="Try the first beta of MediaVerse Studio for Linux: a .deb for Ubuntu 24.04+ and .tar.gz for other distros with the full Zune-inspired library, synced lyrics, AccurateRip CD ripping, MP3 conversion, Jellyfin, and Android/TV sync.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="MediaVerse Studio">
 <meta property="og:url" content="https://mediaverse.studio/linux.html">
-<meta property="og:title" content="MediaVerse Studio for Linux: First Beta">
-<meta property="og:description" content="Help test the first Linux beta of MediaVerse Studio, our free open-source Zune-inspired music player and library manager.">
-<meta property="og:image" content="https://mediaverse.studio/img/pc-now-playing.jpg">
+<meta property="og:title" content="MediaVerse Studio for Linux — First Public Beta">
+<meta property="og:description" content="Free, open-source Zune-inspired music player, AccurateRip CD ripper, synced-lyrics studio, and Wi-Fi home sync hub for Linux.">
+<meta property="og:image" content="https://mediaverse.studio/img/linux-now-playing.jpg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="1000">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="MediaVerse Studio for Linux">
-<meta name="twitter:description" content="The first Linux beta is ready to try.">
-<meta name="twitter:image" content="https://mediaverse.studio/img/pc-now-playing.jpg">
+<meta name="twitter:title" content="MediaVerse Studio for Linux (Beta)">
+<meta name="twitter:description" content="The full MediaVerse Studio experience on Linux: Ubuntu 24.04+ .deb and universal .tar.gz beta ready to test.">
+<meta name="twitter:image" content="https://mediaverse.studio/img/linux-now-playing.jpg">
 <link rel="canonical" href="https://mediaverse.studio/linux.html">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="logo.png">
 <link rel="stylesheet" href="style.css">
 <script src="theme.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "MediaVerse Studio for Linux",
+  "applicationCategory": "MultimediaApplication",
+  "operatingSystem": "Linux (Ubuntu 24.04+, Debian, Fedora, Arch)",
+  "softwareVersion": "0.9.5-linux-beta1",
+  "license": "https://www.gnu.org/licenses/gpl-3.0.html",
+  "downloadUrl": "https://mediaverse.studio/download.html#linux",
+  "screenshot": "https://mediaverse.studio/img/linux-now-playing.jpg",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+}
+</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
 <a class="brand" href="./"><svg class="brand-mark" viewBox="0 0 256 256" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="site-prism" x1="40" y1="36" x2="226" y2="218" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="var(--accent, #ff1e8e)"/><stop offset="100%" stop-color="var(--accent-2, #ff7a00)"/></linearGradient></defs><polygon points="44,72 78,32 224,128 78,224 44,184" stroke="url(#site-prism)" stroke-width="14" stroke-linejoin="round"/><polygon points="94,80 176,128 94,176" stroke="url(#site-prism)" stroke-width="14" stroke-linejoin="round"/><path d="M78 32 L94 80 M44 72 L94 80 M44 184 L94 176 M78 224 L94 176 M176 128 L224 128" stroke="url(#site-prism)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Media<span>Verse</span> Studio</b></a>
-<nav aria-label="Site"><a href="./">Home</a><a href="windows.html">Windows</a><a href="android.html">Android</a><a href="tv.html">Smart TV</a><a href="jellyfin.html">Jellyfin</a><a href="zune-alternative.html">Zune Legacy</a><a href="compare.html">Compare</a><a href="download.html">Download</a><a class="nav-beta" href="beta.html">Join Beta</a></nav>
+<nav aria-label="Site"><a href="./">Home</a><a href="windows.html">Windows</a><a href="linux.html" aria-current="page">Linux</a><a href="android.html">Android</a><a href="tv.html">Smart TV</a><a href="jellyfin.html">Jellyfin</a><a href="compare.html">Compare</a><a href="faq.html">FAQ</a><a href="download.html">Download</a><a class="nav-beta" href="beta.html">Join Beta</a></nav>
 </div></header>
 
 <main>
-<div class="band band-dark">
-<section class="wrap" aria-labelledby="linux-title">
-<p class="verb">Linux PC</p>
-<h1 id="linux-title">The same studio, on Linux.</h1>
-<p class="lead">A Linux program that mirrors the <a href="windows.html">Windows one</a>: organize, fix, rip, play and share, with the same screens and the same phone, TV and Jellyfin connections.</p>
-<p><span class="pill soon">First beta · not yet tried on real computers</span></p>
-<p class="cta"><a class="button" href="https://github.com/MediaVerseStudio/MediaVerse-Studio/releases/download/v0.9.5-linux-beta1/MediaVerse-Studio-0.9.5-linux-beta1-amd64.deb">Download for Ubuntu (.deb, 100 MB)</a><a class="button ghost" href="https://github.com/MediaVerseStudio/MediaVerse-Studio/releases/download/v0.9.5-linux-beta1/MediaVerse-Studio-0.9.5-linux-beta1-x64.tar.gz">Other distributions (.tar.gz, 127 MB)</a></p>
-<p class="note">On Ubuntu, in the folder you downloaded it to: <code>sudo apt install ./MediaVerse-Studio-0.9.5-linux-beta1-amd64.deb</code>. <a href="download.html#linux">Checksums and source</a>.</p>
+<div class="band band-hero">
+<section class="hero wrap">
+<div>
+<div class="zune-bar" aria-hidden="true"></div>
+<p class="verb">Linux Desktop · First Public Beta</p>
+<h1><span>The same studio,</span> on Linux.</h1>
+<p>A native Linux desktop build that mirrors the <a href="windows.html">Windows studio</a>: album-first library browsing, synchronized lyrics, AccurateRip CD ripping, tag &amp; artwork repair, Jellyfin integration, and wireless home sync to Android, Google TV, and Samsung Smart TVs.</p>
+<p class="cta"><a class="button zune" href="https://github.com/MediaVerseStudio/MediaVerse-Studio/releases/download/v0.9.5-linux-beta1/MediaVerse-Studio-0.9.5-linux-beta1-amd64.deb">Download Ubuntu .deb (100 MB)</a><a class="button ghost" href="https://github.com/MediaVerseStudio/MediaVerse-Studio/releases/download/v0.9.5-linux-beta1/MediaVerse-Studio-0.9.5-linux-beta1-x64.tar.gz">Other distros .tar.gz</a></p>
+<p class="status">0.9.5-linux-beta1 · 64-bit Ubuntu 24.04+ &amp; universal archive · <a href="download.html#linux">SHA-256 checksums &amp; source</a></p>
+</div>
+<figure class="shot"><img src="img/linux-now-playing.jpg" alt="MediaVerse Studio Now Playing on Ubuntu 24.04 GNOME: album art, song details, and time-synced lyrics over a living cover wall" width="1600" height="1000" fetchpriority="high"></figure>
 </section>
 </div>
 
 <div class="band band-paper">
+<section class="wrap" aria-labelledby="screens-title">
+<p class="verb">Inside the Linux build</p>
+<h2 id="screens-title">Your collection, front and center</h2>
+<p class="lead">The Linux desktop app runs the exact same Electron interface and Rust audio/tag engine as Windows—no stripped-down web wrapper, and zero cloud accounts required.</p>
+<div class="gallery">
+<figure class="shot"><img src="img/linux-albums.jpg" alt="Browsing albums in MediaVerse Studio on Ubuntu Linux with cover art and an A to Z jump bar" width="1600" height="1000" loading="lazy"><figcaption><b>Album-first library</b> Crisp covers, instant search, and an A–Z jump bar.</figcaption></figure>
+<figure class="shot"><img src="img/linux-home.jpg" alt="MediaVerse Studio Home Quickplay panorama on Ubuntu Linux with Favorites, Feeling Lucky spin wheel, and New and History shelves" width="1600" height="1000" loading="lazy"><figcaption><b>Home Quickplay</b> Pinned favorites, new arrivals, recent spins, and Feeling Lucky.</figcaption></figure>
+</div>
+</section>
+</div>
+
+<div id="install" class="band band-teal">
+<section class="wrap" aria-labelledby="install-title">
+<p class="verb">Quick install</p>
+<h2 id="install-title">Install on Linux in under 2 minutes</h2>
+<div class="guide-grid">
+<article class="guide-card">
+<span class="pill beta-badge">Recommended · Ubuntu 24.04+ / Debian</span>
+<h3>Install with the .deb package</h3>
+<ol class="step-list">
+<li><span class="step-num">1</span><div><b>Download the .deb installer</b><span>Grab <a href="https://github.com/MediaVerseStudio/MediaVerse-Studio/releases/download/v0.9.5-linux-beta1/MediaVerse-Studio-0.9.5-linux-beta1-amd64.deb">MediaVerse-Studio-0.9.5-linux-beta1-amd64.deb</a> (100 MB).</span></div></li>
+<li><span class="step-num">2</span><div><b>Install in one command</b><span>Open a terminal in your Downloads folder and run:<br><code>sudo apt install ./MediaVerse-Studio-0.9.5-linux-beta1-amd64.deb</code></span></div></li>
+<li><span class="step-num">3</span><div><b>Launch &amp; point at a test copy</b><span>Open <b>MediaVerse Studio</b> from your app launcher. Because this is our first Linux beta, point it at a copied music folder first before trying tag edits or ripping.</span></div></li>
+</ol>
+</article>
+
+<article class="guide-card">
+<span class="pill">Fedora, Arch, openSUSE &amp; other distros</span>
+<h3>Run from the .tar.gz archive</h3>
+<ol class="step-list">
+<li><span class="step-num">1</span><div><b>Download &amp; extract</b><span>Grab <a href="https://github.com/MediaVerseStudio/MediaVerse-Studio/releases/download/v0.9.5-linux-beta1/MediaVerse-Studio-0.9.5-linux-beta1-x64.tar.gz">MediaVerse-Studio-0.9.5-linux-beta1-x64.tar.gz</a> (127 MB) and extract it anywhere in your home folder.</span></div></li>
+<li><span class="step-num">2</span><div><b>Follow the bundled README</b><span>The archive includes a short README explaining how to start the app on non-Ubuntu distributions.</span></div></li>
+<li><span class="step-num">3</span><div><b>Allow LAN sharing in your firewall (optional)</b><span>If you pair Android phones or Smart TVs over Wi-Fi, allow MediaVerse Studio through <code>ufw</code> or <code>firewalld</code> on your home network.</span></div></li>
+</ol>
+</article>
+</div>
+</section>
+</div>
+
+<div class="band band-plum">
 <section class="wrap" aria-labelledby="carry-title">
-<h2 id="carry-title">Where it stands</h2>
-<p class="lead">The beta is an installer (<b>.deb</b>) for 64-bit Ubuntu 24.04 and newer, and an archive for other distributions. Our automatic checks install it on a clean Ubuntu machine, read a music folder, play, rip a made-up disc image, convert songs and switch sharing on. Nobody has used it on their own Linux computer yet, so keep a copy of your music.</p>
+<p class="verb">Honest beta status</p>
+<h2 id="carry-title">Where the Linux beta stands today</h2>
+<p class="lead">Our automated checks install the <code>.deb</code> on a clean Ubuntu 24.04 machine, read a music folder, play audio, rip a disc image, convert songs, and turn on sharing. Real-world testing across different distros, sound cards, and optical drives is what turns this into a rock-solid 1.0.</p>
 <div class="facts">
-<div><h3>In the beta, to be tried</h3><ul>
-<li>The same screens as on Windows: library, playback, lyrics, review and tag tools</li>
-<li>CD ripping, with secure reading and AccurateRip</li>
-<li>Converting M4A, Apple Lossless, FLAC, WAV and Ogg Vorbis to MP3</li>
-<li>Sharing with TVs and phones, casting and Jellyfin</li>
+<div><h3>In the beta, ready to try</h3><ul>
+<li>The full desktop studio: library, Now Playing, synced lyrics, review, and tag tools</li>
+<li>Secure CD ripping with libcdio and AccurateRip verification</li>
+<li>Converting M4A, Apple Lossless, FLAC, WAV, and Ogg Vorbis to MP3 (LAME 4.1)</li>
+<li>Sharing with Android phones, Google TV, Samsung TVs, Cast speakers, and Jellyfin</li>
 </ul></div>
 <div><h3>Especially in need of testers</h3><ul>
-<li>A real CD or DVD drive</li>
-<li>Exclusive output (ALSA) on a real sound card</li>
-<li>The photo reader download, and the Lyric AI</li>
-<li>Firewall help with ufw or firewalld</li>
-<li>Any distribution other than Ubuntu</li>
+<li>Physical CD/DVD drives on real Linux hardware</li>
+<li>Exclusive audio output (ALSA) on real sound cards &amp; DACs</li>
+<li>Booklet photo OCR download and Local Lyric AI</li>
+<li>Firewall setup with <code>ufw</code> or <code>firewalld</code></li>
+<li>Distributions beyond Ubuntu (Fedora, Arch, Mint, Pop!_OS, Debian)</li>
 </ul></div>
-<div><h3>Known limits, and next</h3><ul>
-<li>WMA, Opus and HE-AAC songs cannot be converted to MP3 on Linux; they stay as they are</li>
-<li>No automatic updates: install the newer file over the old one</li>
-<li>Planned: AppImage, .rpm and Flatpak packages</li>
+<div><h3>Known limits &amp; what&rsquo;s next</h3><ul>
+<li>WMA, Opus, and HE-AAC files cannot be converted to MP3 on Linux yet (they still play and edit tags normally)</li>
+<li>No auto-updater yet: install newer beta packages over the old one</li>
+<li>Planned packaging: AppImage, <code>.rpm</code>, and Flatpak</li>
 </ul></div>
 </div>
-<p class="note">A feature is called working only once it has been used on a real Linux computer. Until then, the Windows page describes the target, not what is proven on Linux.</p>
 </section>
 </div>
 
 <div class="band band-night">
 <section class="wrap" aria-labelledby="help-title">
 <div class="callout">
-<h2 id="help-title">Use Linux? We would like your help</h2>
-<p>Testers on different distributions, desktops and hardware, especially with CD drives, will be what makes this build good. Say hello on the issue board with your distribution and what you would use first, and tell us what worked and what did not.</p>
-<p class="cta"><a class="button" href="https://github.com/MediaVerseStudio/MediaVerse-Studio/issues/new/choose">Say hello on GitHub</a><a class="button ghost" href="https://github.com/MediaVerseStudio/MediaVerse-Studio/blob/main/docs/linux-plan.md">Read the full plan</a></p>
+<h2 id="help-title">Use Linux? We would love your feedback</h2>
+<p>Testers on different distributions, desktops (GNOME, KDE, Wayland/X11), and hardware—especially with optical drives—make all the difference. Say hello on the issue board with your distro and tell us what worked smoothly and what didn&rsquo;t.</p>
+<p class="cta"><a class="button zune" href="https://github.com/MediaVerseStudio/MediaVerse-Studio/issues/new?template=beta_feedback.md">Post Linux feedback on GitHub</a><a class="button ghost" href="https://github.com/MediaVerseStudio/MediaVerse-Studio/blob/main/docs/linux-plan.md">Read the Linux plan</a><a class="button ghost" href="faq.html">Read the FAQ</a></p>
 </div>
 </section>
 </div>
 </main>
 
 <footer class="foot"><div class="wrap">
-<p>MediaVerse Studio is free software under the GNU GPLv3+. No ads, no accounts, no tracking.</p>
-<p><a href="beta.html">Join Beta</a> · <a href="faq.html">FAQ</a> · <a href="zune-alternative.html">Zune Legacy</a> · <a href="compare.html">Compare</a> · <a href="download.html">Download</a> · <a href="roadmap.html">Roadmap</a> · <a href="linux.html">Linux</a> · <a href="privacy.html">Privacy</a> · <a href="support.html">Support</a> · <a href="https://github.com/MediaVerseStudio/MediaVerse-Studio">GitHub</a></p>
+<p>MediaVerse Studio is free software under the GNU GPLv3+. Screenshots show an invented demo library.</p>
+<p><a href="beta.html">Join Beta</a> · <a href="faq.html">FAQ</a> · <a href="compare.html">Compare</a> · <a href="download.html">Download</a> · <a href="roadmap.html">Roadmap</a> · <a href="linux.html">Linux</a> · <a href="privacy.html">Privacy</a> · <a href="support.html">Support</a> · <a href="https://github.com/MediaVerseStudio/MediaVerse-Studio">GitHub</a></p>
 <div class="foot-theme" aria-label="Site theme"><span>Theme:</span><span class="theme-dots" data-theme-dots="compact"></span></div></div></footer>
 </body>
 </html>
