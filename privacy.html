@@ -10,30 +10,35 @@
 <meta property="og:url" content="https://mediaverse.studio/privacy.html">
 <meta property="og:title" content="Privacy Policy · MediaVerse Studio">
 <meta property="og:description" content="No accounts, no ads, no analytics, and no tracking. Your music stays on your own devices.">
-<meta property="og:image" content="https://mediaverse.studio/img/pc-now-playing.jpg">
+<meta property="og:image" content="https://mediaverse.studio/img/pc-now-playing.jpg?v=20261219b">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="1000">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Privacy Policy · MediaVerse Studio">
 <meta name="twitter:description" content="No accounts, no ads, no tracking. Your music library stays strictly on your own devices.">
-<meta name="twitter:image" content="https://mediaverse.studio/img/pc-now-playing.jpg">
+<meta name="twitter:image" content="https://mediaverse.studio/img/pc-now-playing.jpg?v=20261219b">
 <link rel="canonical" href="https://mediaverse.studio/privacy.html">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="logo.png">
-<link rel="stylesheet" href="style.css?v=20261219">
-<script src="theme.js" defer></script>
+<link rel="stylesheet" href="style.css?v=20261219b">
+<script src="theme.js?v=20261219b" defer></script>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to main content</a>
 <header class="top"><div class="wrap">
 <a class="brand" href="./"><svg class="brand-mark" viewBox="0 0 256 256" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="site-prism" x1="40" y1="36" x2="226" y2="218" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="var(--accent, #ff1e8e)"/><stop offset="100%" stop-color="var(--accent-2, #ff7a00)"/></linearGradient></defs><polygon points="44,72 78,32 224,128 78,224 44,184" stroke="url(#site-prism)" stroke-width="14" stroke-linejoin="round"/><polygon points="94,80 176,128 94,176" stroke="url(#site-prism)" stroke-width="14" stroke-linejoin="round"/><path d="M78 32 L94 80 M44 72 L94 80 M44 184 L94 176 M78 224 L94 176 M176 128 L224 128" stroke="url(#site-prism)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Media<span>Verse</span> Studio</b></a>
 <nav aria-label="Site"><a href="./">Home</a><a href="windows.html">Windows</a><a href="linux.html">Linux</a><a href="android.html">Android</a><a href="tv.html">Smart TV</a><a href="jellyfin.html">Jellyfin</a><a href="compare.html">Compare</a><a href="faq.html">FAQ</a><a href="download.html">Download</a><a class="nav-beta" href="beta.html">Join Beta</a></nav>
 </div></header>
 
-<main class="page wrap">
+<main id="main" class="page wrap">
+<div class="zune-bar" aria-hidden="true"></div>
+<p class="verb">Zero tracking · Local-first</p>
 <h1>Privacy</h1>
 <p class="updated">Last updated 19 December 2026 (version 0.9.5)</p>
 
 <p>MediaVerse Studio is a free project made in spare time. It has no accounts, no advertising and no analytics, and the project does not collect information about you. Your music, your library and your settings stay on your own devices.</p>
 
-<h2>The Windows program</h2>
+<h2>The Windows and Linux programs</h2>
 <p>Your library, favorites, flags, listening history and settings are kept in the program's data folder on your computer. Nothing is sent to us.</p>
 <p>To look things up, the program contacts these outside services directly, only when you use a feature that needs them (the weekly check described under <a href="#new-versions">Checking for new versions</a> is the one exception):</p>
 <ul>
@@ -62,8 +67,8 @@
 <p>MediaVerse Studio can work with a Jellyfin media server that you run. It talks to that server only at a home-network address, never to a server on the internet. You sign in with Jellyfin's Quick Connect code, and the sign-in token is kept on your own device. Using the server, the apps read your song list, covers and lyrics; read and write playlists, including the lists that carry flagged songs; and, on the phone and TV, favorites. If you make profiles, an administrator's name and password are asked once to create the Jellyfin users and are not kept; a profile has no password, so anyone on your home network can use it, and remote access is switched off for it. If you install our test plugin and allow it, a phone can send new music to a folder on your server.</p>
 <p>When you cast a song from the server to a TV or speaker, the link given to that device on your home network contains the sign-in token, as Jellyfin's own casting does; sign out in the program, or end the session on the server, to make it stop working. None of this goes to us.</p>
 
-<h2>The TV app</h2>
-<p>The Samsung TV app talks to MediaVerse Studio on your computer or phone after a one-time pairing code, or to a Jellyfin server you choose, reads a USB drive plugged into the TV, or plays its built-in offline sample library. It looks only on your home network. Names and favorites made on the TV are kept on the TV, or with your computer or server when you play from one. The app does not send anything to us.</p>
+<h2>The TV apps</h2>
+<p>The Samsung TV (Tizen 7.0+) and Google TV / Android TV apps talk to MediaVerse Studio on your computer or phone after a one-time pairing code, or to a Jellyfin server you choose, read a USB drive plugged into a Samsung TV, or play their built-in offline sample library. They look only on your home network. Names and favorites made on the TV are kept on the TV, or with your computer or server when you play from one. The apps do not send anything to us.</p>
 
 <h2>The Android app</h2>
 <p>The Android app plays music stored on your phone and can send what it plays to TVs and speakers on your home network. If you pair it with your computer, or sign in to your Jellyfin server, it can copy the music you choose into the phone's Music folder when you are on your home network, bring back edits, remove songs it added that you stop keeping, keep favorites, flags and playlists in step, and send new music home when you choose to. It replaces copies you put on the phone yourself only if you switch that on and allow it. The keys that let it talk to your computer or server stay on the phone.</p>
@@ -73,7 +78,7 @@
 <p>Starting with the first release after 0.9.5, the Windows, Linux, Android and TV apps look once a week at the project's public list of releases on <strong>GitHub</strong> to see whether a newer version is out, and also when you choose <b>Check now</b> in Settings. GitHub receives your internet address and the technical details that come with any web request, such as the kind of app or browser making it; the Windows and Linux programs also give their version. Nothing about you, your music or your library is sent, and nothing is downloaded or installed. You can switch the weekly check off in Settings.</p>
 
 <h2>This website</h2>
-<p>This website is hosted by GitHub Pages and sets no cookies of its own. GitHub may log visitors' internet addresses for security, as described in GitHub's privacy statement.</p>
+<p>This website is hosted by GitHub Pages and sets no cookies of its own (the live theme picker saves your chosen swatch only in your browser's localStorage). GitHub may log visitors' internet addresses for security, as described in GitHub's privacy statement.</p>
 
 <h2>E-mail</h2>
 <p>If you write to <a href="mailto:contact@mediaverse.studio">contact@mediaverse.studio</a>, your message and address are used only to answer you, and are never shared or sold.</p>

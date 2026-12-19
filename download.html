@@ -10,101 +10,173 @@
 <meta property="og:url" content="https://mediaverse.studio/download.html">
 <meta property="og:title" content="Download MediaVerse Studio 0.9.5 Public Beta">
 <meta property="og:description" content="Free, open-source Zune-inspired music player &amp; library studio for Windows 11, Android, Google TV, Linux, and Samsung Smart TVs.">
-<meta property="og:image" content="https://mediaverse.studio/img/pc-now-playing.jpg">
+<meta property="og:image" content="https://mediaverse.studio/img/pc-now-playing.jpg?v=20261219b">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="1000">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Download MediaVerse Studio 0.9.5 Public Beta">
-<meta name="twitter:description" content="Download for Windows 11 and Android, verify SHA-256 hashes, or join the Google Play closed test.">
-<meta name="twitter:image" content="https://mediaverse.studio/img/pc-now-playing.jpg">
+<meta name="twitter:description" content="Download for Windows 11, Linux, and Android/Google TV, verify SHA-256 hashes, or join the Google Play closed test.">
+<meta name="twitter:image" content="https://mediaverse.studio/img/pc-now-playing.jpg?v=20261219b">
 <link rel="canonical" href="https://mediaverse.studio/download.html">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="logo.png">
-<link rel="stylesheet" href="style.css?v=20261219">
-<script src="theme.js" defer></script>
+<link rel="stylesheet" href="style.css?v=20261219b">
+<script src="theme.js?v=20261219b" defer></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
   "name": "MediaVerse Studio",
   "applicationCategory": "MultimediaApplication",
-  "operatingSystem": "Windows 11, Android 11+, Google TV, Samsung Tizen Smart TV, Ubuntu 24.04+",
+  "operatingSystem": "Windows 11, Android 11+, Google TV, Samsung Tizen 7.0+ Smart TV, Linux (Ubuntu 24.04+)",
   "softwareVersion": "0.9.5",
   "license": "https://www.gnu.org/licenses/gpl-3.0.html",
   "downloadUrl": "https://mediaverse.studio/download.html",
+  "screenshot": "https://mediaverse.studio/img/pc-now-playing.jpg?v=20261219b",
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
 }
 </script>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to main content</a>
 <header class="top"><div class="wrap">
 <a class="brand" href="./"><svg class="brand-mark" viewBox="0 0 256 256" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="site-prism" x1="40" y1="36" x2="226" y2="218" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="var(--accent, #ff1e8e)"/><stop offset="100%" stop-color="var(--accent-2, #ff7a00)"/></linearGradient></defs><polygon points="44,72 78,32 224,128 78,224 44,184" stroke="url(#site-prism)" stroke-width="14" stroke-linejoin="round"/><polygon points="94,80 176,128 94,176" stroke="url(#site-prism)" stroke-width="14" stroke-linejoin="round"/><path d="M78 32 L94 80 M44 72 L94 80 M44 184 L94 176 M78 224 L94 176 M176 128 L224 128" stroke="url(#site-prism)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Media<span>Verse</span> Studio</b></a>
 <nav aria-label="Site"><a href="./">Home</a><a href="windows.html">Windows</a><a href="linux.html">Linux</a><a href="android.html">Android</a><a href="tv.html">Smart TV</a><a href="jellyfin.html">Jellyfin</a><a href="compare.html">Compare</a><a href="faq.html">FAQ</a><a href="download.html" aria-current="page">Download</a><a class="nav-beta" href="beta.html">Join Beta</a></nav>
 </div></header>
 
-<main class="page wrap">
-<h1>Download MediaVerse Studio</h1>
-<p>The current public beta is <b>0.9.5</b> (published 18 December 2026) across Windows 11, Android &amp; Google TV, and Samsung Smart TVs. MediaVerse Studio is 100% free software under the GNU GPLv3+: no ads, no accounts, no tracking. Browsing and playback are strictly read-only; back up a small folder before trying tools that edit files (every edit previews first and most have undo), and <a href="beta.html">join our beta testing mission</a>.</p>
+<main id="main">
+<div class="band band-hero">
+<section class="wrap" aria-labelledby="dl-head">
+<div class="zune-bar" aria-hidden="true"></div>
+<p class="verb">Public Beta 0.9.5 · Published 18 December 2026</p>
+<h1 id="dl-head"><span>Download</span> MediaVerse Studio</h1>
+<p class="lead">100% free software under the GNU GPLv3+: no ads, no accounts, and no tracking. Browsing and playback are strictly read-only; back up a small folder before trying tools that edit files (every edit previews first and most have undo), and <a href="beta.html">join our beta testing mission</a>.</p>
+<nav class="guide-pills" aria-label="Jump to platform download">
+<a href="#windows">Windows 11</a>
+<a href="#android">Android &amp; Google TV</a>
+<a href="#linux">Linux Beta</a>
+<a href="#samsung">Samsung Smart TV</a>
+<a href="#new">New in 0.9.5</a>
+<a href="#checksums">SHA-256 &amp; Source</a>
+<a href="#signing">Code Signing</a>
+</nav>
 
+<div class="dl-grid">
+<article id="windows" class="dl-card">
+<div class="dl-card-head"><span class="pill">Desktop · Windows 11 (64-bit)</span><span class="dl-meta">160 MB · v0.9.5</span></div>
 <h2>Windows 11</h2>
-<p class="cta"><a class="button" href="https://github.com/MediaVerseStudio/MediaVerse-Studio/releases/download/v0.9.5/MediaVerse-Studio-Setup.exe">Download the Windows installer (160 MB)</a></p>
+<p>Per-user installer—no administrator rights needed. Close MediaVerse Studio first when updating from an earlier beta.</p>
 <ul>
-<li>A per-user installer: no administrator rights needed. Windows 11, 64-bit.</li>
-<li><b>This beta installer is not code signed yet</b> (see the code signing section below). Windows SmartScreen therefore says &ldquo;Windows protected your PC&rdquo;: choose <i>More info</i>, then <i>Run anyway</i>.</li>
-<li>Updating from an earlier beta: close MediaVerse Studio, then run the installer.</li>
+<li><b>Not code signed yet</b> while <a href="#signing">SignPath Foundation</a> onboarding completes: Windows SmartScreen will say &ldquo;Windows protected your PC&rdquo;—choose <i>More info</i>, then <i>Run anyway</i>.</li>
+<li>Verify the installer hash anytime under <a href="#checksums">SHA-256 checksums</a> below.</li>
 </ul>
+<p class="cta"><a class="button zune" href="https://github.com/MediaVerseStudio/MediaVerse-Studio/releases/download/v0.9.5/MediaVerse-Studio-Setup.exe">Download Windows installer (160 MB)</a><a class="button ghost" href="beta.html#guide-windows">Setup guide</a></p>
+</article>
 
+<article id="android" class="dl-card">
+<div class="dl-card-head"><span class="pill beta-badge">Mobile, Auto &amp; TV · Android 11+</span><span class="dl-meta">2.3 MB · v0.9.5</span></div>
 <h2>Android &amp; Google TV</h2>
-<p class="cta"><a class="button" href="https://github.com/MediaVerseStudio/MediaVerse-Studio/releases/download/v0.9.5/MediaVerse-Studio-0.9.5.apk">Download the Android APK (2.3 MB)</a><a class="button zune" href="beta.html">Join Google Play Closed Test</a></p>
+<p>Signed APK with phone, Android Auto, and built-in Google TV / Android TV modes. Install over an earlier beta to keep your data.</p>
 <ul>
-<li>Android 11 or newer (includes Google TV / Android TV mode). Open the file on your phone and allow &ldquo;install unknown apps&rdquo; for the app you opened it from. Install it over an earlier beta; your data is kept. Installing on a TV? <a href="tv.html#google-tv-guide">Follow our 3-minute Google TV guide</a>.</li>
-<li>Signed with the project&rsquo;s own key. Our <strong>Google Play closed test is open now</strong>—joining helps us meet Google&rsquo;s 12-tester / 14-day requirement to publish publicly (including Android Auto without developer mode). If you switch between a sideloaded <code>.apk</code> and Google Play, uninstall the other build first.</li>
+<li>Open the file on your phone and allow &ldquo;install unknown apps&rdquo; for your browser or Files app. On a TV? <a href="tv.html#google-tv-guide">Follow our 3-minute Google TV guide</a>.</li>
+<li>Our <strong>Google Play closed test is open now</strong>—joining helps unlock public Play Store release and Android Auto without developer mode. Uninstall the sideloaded <code>.apk</code> before switching to Google Play (or vice versa).</li>
 </ul>
+<p class="cta"><a class="button zune" href="beta.html">Join Google Play Closed Test</a><a class="button ghost" href="https://github.com/MediaVerseStudio/MediaVerse-Studio/releases/download/v0.9.5/MediaVerse-Studio-0.9.5.apk">Download Android APK (2.3 MB)</a></p>
+</article>
 
-<h2 id="linux">Linux (first beta)</h2>
-<p class="cta"><a class="button" href="https://github.com/MediaVerseStudio/MediaVerse-Studio/releases/download/v0.9.5-linux-beta1/MediaVerse-Studio-0.9.5-linux-beta1-amd64.deb">Download for Ubuntu (.deb, 100 MB)</a><a class="button ghost" href="https://github.com/MediaVerseStudio/MediaVerse-Studio/releases/download/v0.9.5-linux-beta1/MediaVerse-Studio-0.9.5-linux-beta1-x64.tar.gz">Other distributions (.tar.gz, 127 MB)</a></p>
+<article id="linux" class="dl-card">
+<div class="dl-card-head"><span class="pill soon">Desktop · First Linux Beta</span><span class="dl-meta">100 MB .deb · 127 MB .tar.gz</span></div>
+<h2>Linux (first beta)</h2>
+<p>For 64-bit Ubuntu 24.04+ (<code>.deb</code>) and other distributions (<code>.tar.gz</code> with bundled README).</p>
 <ul>
-<li>64-bit Ubuntu 24.04 or newer: run <code>sudo apt install ./MediaVerse-Studio-0.9.5-linux-beta1-amd64.deb</code> in the folder you downloaded it to. The archive is for other distributions and has not been tried on any of them; its README says how to start it.</li>
-<li><b>This is an early test build.</b> It passes our automatic checks on Ubuntu, but nobody has used it on their own Linux computer yet. Point it at a copy of some music first. <a href="linux.html">What to try, and what is known not to work</a>.</li>
+<li>Ubuntu install command:<div class="cmd-row"><code>sudo apt install ./MediaVerse-Studio-0.9.5-linux-beta1-amd64.deb</code><button type="button" class="copy-btn" data-copy="sudo apt install ./MediaVerse-Studio-0.9.5-linux-beta1-amd64.deb">Copy</button></div></li>
+<li><b>Early test build:</b> passes automated checks on Ubuntu, not yet widely used on real Linux machines—point it at a copied music folder first. <a href="linux.html">What to try &amp; known limits</a>.</li>
 </ul>
+<p class="cta"><a class="button" href="https://github.com/MediaVerseStudio/MediaVerse-Studio/releases/download/v0.9.5-linux-beta1/MediaVerse-Studio-0.9.5-linux-beta1-amd64.deb">Ubuntu .deb (100 MB)</a><a class="button ghost" href="https://github.com/MediaVerseStudio/MediaVerse-Studio/releases/download/v0.9.5-linux-beta1/MediaVerse-Studio-0.9.5-linux-beta1-x64.tar.gz">Other distros .tar.gz (127 MB)</a></p>
+</article>
 
-<h2>Samsung TVs</h2>
+<article id="samsung" class="dl-card">
+<div class="dl-card-head"><span class="pill">Living Room · Samsung Tizen 7.0+</span><span class="dl-meta">v0.9.5 in store review</span></div>
+<h2>Samsung Smart TVs</h2>
+<p>Going through Samsung TV App Store certification for Samsung Smart TVs running Tizen 7.0 and newer (United States).</p>
 <ul>
-<li><b>Samsung TVs (v0.9.5):</b> going through Samsung TV App Store certification, for Samsung Smart TVs running Tizen 7.0 and newer (United States). Once approved, you will be able to install it directly from the Samsung TV Apps store; until then follow our <a href="tv.html#samsung-sideload">step-by-step Samsung TV sideloading guide</a>.</li>
+<li>Once approved, install directly from the Samsung TV Apps store with your remote.</li>
+<li>Want to try it on your Samsung TV right now? Follow our 5-step Developer Mode sideloading walkthrough.</li>
 </ul>
+<p class="cta"><a class="button ghost" href="tv.html#samsung-sideload">Samsung TV sideload guide</a><a class="button ghost" href="tv.html">Explore Smart TV app</a></p>
+</article>
+</div>
+</section>
+</div>
 
-<h2 id="new">New in 0.9.5</h2>
-<ul>
-<li><b>Samsung TV and Google TV:</b> the first album is highlighted when a library opens, and the remote&rsquo;s Play key starts the highlighted album or song. The mini player can be reached with the remote, and Now Playing uses less power.</li>
-<li><b>Android Auto:</b> sharper covers on 1080p car screens, and Genres and Songs stay reachable (under More) in cars that show only a few tabs.</li>
-<li><b>Ripping:</b> the Rip page says when an album is already in your library, and no longer contradicts a strong track-length match. The MP3 encoder is now LAME 4.1.</li>
-<li><b>Lyrics:</b> fixes for reading and keeping lyrics in FLAC, Ogg and MP3 tags. The Lyric AI can listen to FLACs of any sample rate, up to 24 bits.</li>
-<li><b>Artwork:</b> M4A songs are given only a front cover, the one picture their tags can label.</li>
-<li><b>Windows:</b> press <code>N</code>, or click the player bar, to open and close Now Playing.</li>
-</ul>
+<div id="new" class="band band-dark">
+<section class="wrap" aria-labelledby="new-title">
+<p class="verb">Release highlights</p>
+<h2 id="new-title">New in 0.9.5</h2>
+<div class="facts three">
+<div><h3>Samsung TV &amp; Google TV</h3><p>The first album is highlighted when a library opens, and the remote&rsquo;s Play key starts the highlighted album or song. The mini player can be reached with the remote, and Now Playing uses less power.</p></div>
+<div><h3>Android Auto</h3><p>Sharper covers on 1080p car screens, and Genres and Songs stay reachable (under More) in cars that show only a few tabs.</p></div>
+<div><h3>CD Ripping</h3><p>The Rip page says when an album is already in your library, and no longer contradicts a strong track-length match. The MP3 encoder is now LAME 4.1.</p></div>
+<div><h3>Lyrics &amp; Lyric AI</h3><p>Fixes for reading and keeping lyrics in FLAC, Ogg, and MP3 tags. The Lyric AI can listen to FLACs of any sample rate, up to 24 bits.</p></div>
+<div><h3>Artwork</h3><p>M4A songs are given only a front cover—the one picture their tags can label cleanly.</p></div>
+<div><h3>Windows</h3><p>Press <code>N</code>, or click the player bar, to open and close Now Playing instantly.</p></div>
+</div>
+</section>
+</div>
 
-<h2>Source code and checking your download</h2>
-<p class="cta"><a class="button ghost" href="https://github.com/MediaVerseStudio/MediaVerse-Studio/releases/download/v0.9.5/MediaVerse-Studio-Source-c98f687.zip">Source bundle for this build (30 MB)</a><a class="button ghost" href="https://github.com/MediaVerseStudio/MediaVerse-Studio">The repository on GitHub</a><a class="button ghost" href="https://github.com/MediaVerseStudio/MediaVerse-Studio/releases/tag/v0.9.5">Release notes and all files</a></p>
-<p>The source bundle holds the program&rsquo;s source and the exact third-party source archives it uses (libcdio, LAME and libiconv are GPL or LGPL, so the source is offered with the program). To check a download, run <code>Get-FileHash &lt;file&gt;</code> in PowerShell, or <code>sha256sum &lt;file&gt;</code> on Linux, and compare it with the SHA-256 value here:</p>
-<ul>
-<li>MediaVerse-Studio-Setup.exe<br><code style="word-break:break-all">3d4e74175cb2b113b5494cc1edffc2afe40f053b5f29474a5d1f4d9e53c6ca0e</code></li>
-<li>MediaVerse-Studio-0.9.5.apk<br><code style="word-break:break-all">da3440a20eb5e800e9b4446102bca1c06a0bf9ea7bde3b2f282b23eeedc2d8e5</code></li>
-<li>MediaVerse-Studio-Source-c98f687.zip<br><code style="word-break:break-all">aeb928c3d16136a96b6bc52115c66b4846e716275aed3fefb90bfb4c3ce37eb9</code></li>
-<li>MediaVerse-Studio-0.9.5-linux-beta1-amd64.deb<br><code style="word-break:break-all">5fdbfb85c1d7946bf2c8274c57c8be03691d01334814c8e36534d474735530cd</code></li>
-<li>MediaVerse-Studio-0.9.5-linux-beta1-x64.tar.gz<br><code style="word-break:break-all">8c01cc5da196dc223bde64e2ccf614b7465e57fd832367a9ae0485565c08ed50</code></li>
-<li>MediaVerse-Studio-0.9.5-linux-beta1-third-party-sources.tar<br><code style="word-break:break-all">5ffe218ea6fdacc47af554d047c36ecab59f70cfa21d79a97809743563e40df2</code></li>
-</ul>
-<p>The Linux beta is built from a newer commit than the other downloads. Its source is at <a href="https://github.com/MediaVerseStudio/MediaVerse-Studio/releases/tag/v0.9.5-linux-beta1">its own release</a>, with the <a href="https://github.com/MediaVerseStudio/MediaVerse-Studio/releases/download/v0.9.5-linux-beta1/MediaVerse-Studio-0.9.5-linux-beta1-third-party-sources.tar">LAME and libcdio source archives (9 MB)</a> it was built from.</p>
+<div id="checksums" class="band band-paper">
+<section class="wrap" aria-labelledby="source-title">
+<p class="verb">Verify &amp; inspect</p>
+<h2 id="source-title">Source code &amp; SHA-256 checksums</h2>
+<p class="lead">The source bundle holds the program&rsquo;s source and the exact third-party source archives it uses (libcdio, LAME, and libiconv are GPL or LGPL, so the source is offered with the program). Verify a download with <code>Get-FileHash &lt;file&gt;</code> in PowerShell or <code>sha256sum &lt;file&gt;</code> on Linux:</p>
+<p class="cta" style="margin-top:0;margin-bottom:1.2rem"><a class="button" href="https://github.com/MediaVerseStudio/MediaVerse-Studio/releases/download/v0.9.5/MediaVerse-Studio-Source-c98f687.zip">Source bundle (30 MB)</a><a class="button ghost" href="https://github.com/MediaVerseStudio/MediaVerse-Studio">Repository on GitHub</a><a class="button ghost" href="https://github.com/MediaVerseStudio/MediaVerse-Studio/releases/tag/v0.9.5">Release notes &amp; all files</a></p>
 
-<h2 id="signing">Code signing policy</h2>
+<div class="hash-list">
+<div class="hash-row">
+<div class="hash-info"><span class="hash-name">MediaVerse-Studio-Setup.exe</span><code class="hash-code">3d4e74175cb2b113b5494cc1edffc2afe40f053b5f29474a5d1f4d9e53c6ca0e</code></div>
+<button type="button" class="copy-btn" data-copy="3d4e74175cb2b113b5494cc1edffc2afe40f053b5f29474a5d1f4d9e53c6ca0e">Copy SHA-256</button>
+</div>
+<div class="hash-row">
+<div class="hash-info"><span class="hash-name">MediaVerse-Studio-0.9.5.apk</span><code class="hash-code">da3440a20eb5e800e9b4446102bca1c06a0bf9ea7bde3b2f282b23eeedc2d8e5</code></div>
+<button type="button" class="copy-btn" data-copy="da3440a20eb5e800e9b4446102bca1c06a0bf9ea7bde3b2f282b23eeedc2d8e5">Copy SHA-256</button>
+</div>
+<div class="hash-row">
+<div class="hash-info"><span class="hash-name">MediaVerse-Studio-Source-c98f687.zip</span><code class="hash-code">aeb928c3d16136a96b6bc52115c66b4846e716275aed3fefb90bfb4c3ce37eb9</code></div>
+<button type="button" class="copy-btn" data-copy="aeb928c3d16136a96b6bc52115c66b4846e716275aed3fefb90bfb4c3ce37eb9">Copy SHA-256</button>
+</div>
+<div class="hash-row">
+<div class="hash-info"><span class="hash-name">MediaVerse-Studio-0.9.5-linux-beta1-amd64.deb</span><code class="hash-code">5fdbfb85c1d7946bf2c8274c57c8be03691d01334814c8e36534d474735530cd</code></div>
+<button type="button" class="copy-btn" data-copy="5fdbfb85c1d7946bf2c8274c57c8be03691d01334814c8e36534d474735530cd">Copy SHA-256</button>
+</div>
+<div class="hash-row">
+<div class="hash-info"><span class="hash-name">MediaVerse-Studio-0.9.5-linux-beta1-x64.tar.gz</span><code class="hash-code">8c01cc5da196dc223bde64e2ccf614b7465e57fd832367a9ae0485565c08ed50</code></div>
+<button type="button" class="copy-btn" data-copy="8c01cc5da196dc223bde64e2ccf614b7465e57fd832367a9ae0485565c08ed50">Copy SHA-256</button>
+</div>
+<div class="hash-row">
+<div class="hash-info"><span class="hash-name">MediaVerse-Studio-0.9.5-linux-beta1-third-party-sources.tar</span><code class="hash-code">5ffe218ea6fdacc47af554d047c36ecab59f70cfa21d79a97809743563e40df2</code></div>
+<button type="button" class="copy-btn" data-copy="5ffe218ea6fdacc47af554d047c36ecab59f70cfa21d79a97809743563e40df2">Copy SHA-256</button>
+</div>
+</div>
+<p class="note">The Linux beta is built from a newer commit than the other downloads. Its source is at <a href="https://github.com/MediaVerseStudio/MediaVerse-Studio/releases/tag/v0.9.5-linux-beta1">its own release</a>, with the <a href="https://github.com/MediaVerseStudio/MediaVerse-Studio/releases/download/v0.9.5-linux-beta1/MediaVerse-Studio-0.9.5-linux-beta1-third-party-sources.tar">LAME and libcdio source archives (9 MB)</a> it was built from.</p>
+</section>
+</div>
+
+<div id="signing" class="band band-night">
+<section class="wrap" aria-labelledby="signing-title">
+<div class="callout">
+<p class="verb">Transparency &amp; security</p>
+<h2 id="signing-title">Code signing policy</h2>
 <p>This project uses the <a href="https://signpath.org/">SignPath Foundation</a> for code signing. <b>Free code signing provided by <a href="https://signpath.io/">SignPath.io</a>, certificate by SignPath Foundation.</b></p>
-<ul>
-<li><b>Status:</b> the 0.9.5 beta installer above is not signed yet. Windows installers published on this page after the SignPath Foundation certificate is in use are signed, and this page will say so.</li>
-<li><b>What is signed:</b> only the project&rsquo;s own Windows installer and program files, built from the public source in this repository. Nothing from other projects is signed with this certificate.</li>
-<li><b>Roles:</b> the committer, reviewer and approver is the project owner, Kris Turner (<a href="https://github.com/kris-sparky">@kris-sparky</a>). Every release is approved by hand before it is signed.</li>
-<li><b>Privacy:</b> the program does not send your music, your library or any usage data to the project, and has no telemetry. It contacts an outside service only for a feature you use (for example MusicBrainz for a disc lookup, or LRCLIB for lyrics), sending only what that lookup needs. Details: <a href="privacy.html">privacy</a>.</li>
-</ul>
-
-<h2>Help and feedback</h2>
-<p>Questions, problems and ideas go on the <a href="https://github.com/MediaVerseStudio/MediaVerse-Studio/issues/new/choose">GitHub issue board</a>. More on <a href="support.html">the support page</a>.</p>
+<div class="facts four">
+<div><h3>Status</h3><p>The 0.9.5 beta installer above is not signed yet. Windows installers published on this page after the SignPath Foundation certificate is in use are signed, and this page will say so.</p></div>
+<div><h3>What is signed</h3><p>Only the project&rsquo;s own Windows installer and program files, built from the public source in this repository. Nothing from other projects is signed with this certificate.</p></div>
+<div><h3>Roles</h3><p>The committer, reviewer, and approver is the project owner, Kris Turner (<a href="https://github.com/kris-sparky">@kris-sparky</a>). Every release is approved by hand before it is signed.</p></div>
+<div><h3>Privacy</h3><p>No music, library data, or usage telemetry is ever sent to us. Outside services are contacted only for features you use (such as MusicBrainz or LRCLIB). Details: <a href="privacy.html">Privacy</a>.</p></div>
+</div>
+<p class="cta"><a class="button zune" href="beta.html">Join the beta mission</a><a class="button ghost" href="https://github.com/MediaVerseStudio/MediaVerse-Studio/issues/new/choose">Ask or report on GitHub</a><a class="button ghost" href="support.html">Support &amp; credits</a></p>
+</div>
+</section>
+</div>
 </main>
 
 <footer class="foot"><div class="wrap">

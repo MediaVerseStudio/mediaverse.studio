@@ -10,18 +10,18 @@
 <meta property="og:url" content="https://mediaverse.studio/beta.html">
 <meta property="og:title" content="Join the MediaVerse Studio Beta — Help Unlock Google Play &amp; More">
 <meta property="og:description" content="Love owning your music collection? Try MediaVerse Studio safely on Windows 11, Linux, Android, Google TV, or Samsung TV and help an open-source Zune-inspired player reach the app stores.">
-<meta property="og:image" content="https://mediaverse.studio/img/pc-now-playing.jpg">
+<meta property="og:image" content="https://mediaverse.studio/img/pc-now-playing.jpg?v=20261219b">
 <meta property="og:image:width" content="1600">
-<meta property="og:image:height" content="1001">
+<meta property="og:image:height" content="1000">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Join the MediaVerse Studio Beta">
 <meta name="twitter:description" content="Help test a free, open-source Zune-inspired music player across Windows 11, Linux, Android, Google TV, Samsung TV, and Jellyfin.">
-<meta name="twitter:image" content="https://mediaverse.studio/img/pc-now-playing.jpg">
+<meta name="twitter:image" content="https://mediaverse.studio/img/pc-now-playing.jpg?v=20261219b">
 <link rel="canonical" href="https://mediaverse.studio/beta.html">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="logo.png">
-<link rel="stylesheet" href="style.css?v=20261219">
-<script src="theme.js" defer></script>
+<link rel="stylesheet" href="style.css?v=20261219b">
+<script src="theme.js?v=20261219b" defer></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -56,7 +56,15 @@
       "name": "Do I need a Jellyfin server to use MediaVerse Studio?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Jellyfin is completely optional. The Windows and Linux desktop apps share and sync directly with Android phones, Google TV, Samsung TVs, and Cast speakers over your home Wi-Fi network on their own."
+        "text": "No. Jellyfin is completely optional. The Windows and Linux desktop apps pair and sync directly with Android phones, Google TV, Samsung Smart TVs, and Cast/DLNA speakers over your home Wi-Fi network on their own."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens if I switch between the sideloaded Android APK and Google Play later?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Uninstall the sideloaded APK before installing from Google Play (or vice versa) because Google Play re-signs builds with its store key. Your music files stay safely in your phone's Music folder."
       }
     }
   ]
@@ -64,12 +72,13 @@
 </script>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to main content</a>
 <header class="top"><div class="wrap">
 <a class="brand" href="./"><svg class="brand-mark" viewBox="0 0 256 256" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="site-prism" x1="40" y1="36" x2="226" y2="218" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="var(--accent, #ff1e8e)"/><stop offset="100%" stop-color="var(--accent-2, #ff7a00)"/></linearGradient></defs><polygon points="44,72 78,32 224,128 78,224 44,184" stroke="url(#site-prism)" stroke-width="14" stroke-linejoin="round"/><polygon points="94,80 176,128 94,176" stroke="url(#site-prism)" stroke-width="14" stroke-linejoin="round"/><path d="M78 32 L94 80 M44 72 L94 80 M44 184 L94 176 M78 224 L94 176 M176 128 L224 128" stroke="url(#site-prism)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Media<span>Verse</span> Studio</b></a>
 <nav aria-label="Site"><a href="./">Home</a><a href="windows.html">Windows</a><a href="linux.html">Linux</a><a href="android.html">Android</a><a href="tv.html">Smart TV</a><a href="jellyfin.html">Jellyfin</a><a href="compare.html">Compare</a><a href="faq.html">FAQ</a><a href="download.html">Download</a><a class="nav-beta" href="beta.html" aria-current="page">Join Beta</a></nav>
 </div></header>
 
-<main>
+<main id="main">
 <div class="band band-hero">
 <section class="hero wrap">
 <div>
@@ -84,7 +93,7 @@
 <li>Safe read-only browsing &amp; listening</li>
 </ul>
 </div>
-<figure class="shot"><img src="img/tv-now-playing.jpg" alt="MediaVerse Studio Now Playing with synced lyrics and living cover-art wall" width="1600" height="902" fetchpriority="high"></figure>
+<figure class="shot"><img src="img/tv-now-playing.jpg?v=20261219b" alt="MediaVerse Studio Now Playing on Smart TV: album cover and track info on the left, time-synced lyrics highlighted on the right over a warm cover-driven OLED ambient glow" width="1920" height="1080" fetchpriority="high"></figure>
 </section>
 </div>
 
@@ -151,7 +160,7 @@
 <p>Mirrors the Windows studio: library, playback, synced lyrics, CD ripping, MP3 conversion, Jellyfin, and phone/TV sync.</p>
 <ol class="step-list">
 <li><span class="step-num">1</span><div><b>Download the right package</b><span>Grab the <code>.deb</code> for Ubuntu 24.04+ (or <code>.tar.gz</code> for Fedora, Arch, Debian, etc.) from <a href="download.html#linux">Downloads</a>.</span></div></li>
-<li><span class="step-num">2</span><div><b>Install in one command (Ubuntu)</b><span>Open a terminal in your Downloads folder and run:<br><code>sudo apt install ./MediaVerse-Studio-0.9.5-linux-beta1-amd64.deb</code></span></div></li>
+<li><span class="step-num">2</span><div><b>Install in one command (Ubuntu)</b><span>Open a terminal in your Downloads folder and run:<div class="cmd-row"><code>sudo apt install ./MediaVerse-Studio-0.9.5-linux-beta1-amd64.deb</code><button type="button" class="copy-btn" data-copy="sudo apt install ./MediaVerse-Studio-0.9.5-linux-beta1-amd64.deb">Copy</button></div></span></div></li>
 <li><span class="step-num">3</span><div><b>Test on a copy first</b><span>Because this is our very first Linux beta, point it at a copied folder of music while trying tag edits, CD ripping, or MP3 conversion.</span></div></li>
 <li><span class="step-num">4</span><div><b>Tell us your distro &amp; hardware</b><span>Let us know what worked (especially CD drives, ALSA audio, and firewalls) on GitHub!</span></div></li>
 </ol>
@@ -163,9 +172,9 @@
 <h3>Android Phone &amp; Android Auto</h3>
 <p>Two easy ways to test—joining the Google Play Closed Test is the fastest way to help us launch publicly.</p>
 <ol class="step-list">
-<li><span class="step-num">A</span><div><b>Recommended: Google Play Closed Test (unlocks Android Auto)</b><span>Email your Google Play address to <a href="mailto:contact@mediaverse.studio?subject=Google%20Play%20Closed%20Test%20Opt-In">contact@mediaverse.studio</a>. We&rsquo;ll send you an official Google Play opt-in link—tap <b>Accept</b>, install from the Play Store, and keep it installed for 14 days.</span></div></li>
-<li><span class="step-num">B</span><div><b>Instant option: Direct APK sideload (2 minutes)</b><span>Download <code>MediaVerse-Studio-0.9.5.apk</code> on your phone, tap the file, allow <b>Install unknown apps</b> for your browser/Files app, and tap <b>Install</b>.</span></div></li>
-<li><span class="step-num">3</span><div><b>Connect your music</b><span>Play music already on your phone right away, or open <b>Settings &gt; Sync</b> to pull albums wirelessly from your Windows/Linux PC or Jellyfin server.</span></div></li>
+<li><span class="step-num">1A</span><div><b>Recommended: Google Play Closed Test (unlocks Android Auto)</b><span>Email your Google Play address to <a href="mailto:contact@mediaverse.studio?subject=Google%20Play%20Closed%20Test%20Opt-In">contact@mediaverse.studio</a>. We&rsquo;ll send you an official Google Play opt-in link—tap <b>Accept</b>, install from the Play Store, and keep it installed for 14 days.</span></div></li>
+<li><span class="step-num">1B</span><div><b>Instant option: Direct APK sideload (2 minutes)</b><span>Download <code>MediaVerse-Studio-0.9.5.apk</code> on your phone, tap the file, allow <b>Install unknown apps</b> for your browser/Files app, and tap <b>Install</b>.</span></div></li>
+<li><span class="step-num">2</span><div><b>Connect your music</b><span>Play music already on your phone right away, or open <b>Settings &gt; Sync</b> to pull albums wirelessly from your Windows/Linux PC or Jellyfin server.</span></div></li>
 </ol>
 <div class="guide-tip"><strong>Switching later?</strong> If you start with the sideloaded APK and later join Google Play, uninstall the APK first—your music files stay untouched in your Music folder.</div>
 <p class="cta"><a class="button zune" href="mailto:contact@mediaverse.studio?subject=Google%20Play%20Closed%20Test%20Opt-In">Request Play invite</a><a class="button ghost" href="download.html">Direct APK</a></p>
@@ -237,8 +246,12 @@
 <p>Our 0.9.5 beta installer is unsigned while we finish onboarding with the SignPath Foundation for free open-source code signing. Click <em>More info → Run anyway</em>, verify the SHA-256 hash on the <a href="download.html">Download page</a>, or inspect and build directly from the public GPLv3 repository on GitHub.</p>
 </details>
 <details class="faq-item">
+<summary>How does the Android Google Play Closed Test work?</summary>
+<p>Google requires new developer accounts to have at least 12 testers opted in to a closed test for 14 consecutive days before publishing publicly on Google Play. Send your Google Play email address privately to <a href="mailto:contact@mediaverse.studio?subject=Google%20Play%20Closed%20Test%20Opt-In">contact@mediaverse.studio</a> to receive your invite link, or sideload the signed <code>.apk</code> today.</p>
+</details>
+<details class="faq-item">
 <summary>Do I need a Jellyfin server to test MediaVerse Studio?</summary>
-<p>Not at all. Jellyfin is completely optional. The Windows app pairs directly with your Android phone, Samsung TV, Chromecast, or DLNA speakers over your home Wi-Fi network.</p>
+<p>Not at all. Jellyfin is completely optional. The Windows and Linux desktop apps pair and sync directly with your Android phone, Google TV, Samsung Smart TV, Chromecast, or DLNA speakers over your home Wi-Fi network.</p>
 </details>
 <details class="faq-item">
 <summary>What happens if I switch between the sideloaded Android APK and Google Play later?</summary>
