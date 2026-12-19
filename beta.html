@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Join the Beta — Test MediaVerse Studio on Windows 11, Android &amp; Samsung TV</title>
-<meta name="description" content="Join the MediaVerse Studio public beta. Help test our free, open-source Zune-inspired music player on Windows 11, Android (Google Play 14-day closed test), Samsung Smart TV, Jellyfin, and Linux.">
+<title>Join the Beta — Test MediaVerse Studio on Windows, Linux, Android, Google TV &amp; Samsung TV</title>
+<meta name="description" content="Join the MediaVerse Studio public beta with dead-simple step-by-step setup guides for Windows 11, Linux, Android &amp; Android Auto, Google TV, Samsung Smart TV (Tizen 7.0+), and Jellyfin.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="MediaVerse Studio">
 <meta property="og:url" content="https://mediaverse.studio/beta.html">
@@ -77,7 +77,7 @@
 <p class="verb">Public Beta 0.9.5</p>
 <h1><span>Help shape</span> the next great music player.</h1>
 <p>If you still care about album art, clean tags, accurate CD rips, and owning your own music, we want your eyes and ears on MediaVerse Studio. Listen normally, tell us what feels rough, and help get a free open-source player into the app stores.</p>
-<p class="cta"><a class="button zune" href="mailto:contact@mediaverse.studio?subject=Google%20Play%20Closed%20Test%20Opt-In&amp;body=Hi%20Kris%2C%0A%0AI'd%20love%20to%20join%20the%20MediaVerse%20Studio%20Android%20closed%20test!%0A%0AMy%20Google%20Play%20email%3A%20%0ADevices%20I'll%20test%20on%20(Windows%2FAndroid%2FSamsung%20TV%2FJellyfin)%3A%20">Join Android Closed Test</a><a class="button ghost" href="download.html">Download Windows &amp; APK</a></p>
+<p class="cta"><a class="button zune" href="mailto:contact@mediaverse.studio?subject=Google%20Play%20Closed%20Test%20Opt-In&amp;body=Hi%20Kris%2C%0A%0AI'd%20love%20to%20join%20the%20MediaVerse%20Studio%20Android%20%2F%20Google%20TV%20closed%20test!%0A%0AMy%20Google%20Play%20email%3A%20%0ADevices%20I'll%20test%20on%20(Windows%2FLinux%2FAndroid%2FGoogle%20TV%2FSamsung%20TV%2FJellyfin)%3A%20">Join Android &amp; TV Closed Test</a><a class="button ghost" href="#quickstart">5-minute setup guides</a><a class="button ghost" href="download.html">All downloads</a></p>
 <ul class="trust-strip">
 <li>No rote test scripts required</li>
 <li>Zero telemetry or data collection</li>
@@ -95,24 +95,117 @@
 <div class="facts">
 <div>
 <span class="pill beta-badge">Priority #1 · Open now</span>
-<h3>Android &amp; Android Auto (Google Play)</h3>
-<p>Google requires <strong>12 opted-in testers for 14 consecutive days</strong> before publishing a new developer's app on Google Play—which also unlocks Android Auto without developer mode.</p>
+<h3>Android, Android Auto &amp; Google TV</h3>
+<p>Google requires <strong>12 opted-in testers for 14 consecutive days</strong> before publishing publicly on Google Play—which unlocks Android Auto without developer mode and one-click installs on <strong>Google TV &amp; Android TV</strong>.</p>
 <p class="cta"><a class="button zune" href="mailto:contact@mediaverse.studio?subject=Google%20Play%20Closed%20Test%20Opt-In">Request Play Store invite</a></p>
-<p class="note">Email your Google Play address privately (never post it publicly). Want to try right this second? <a href="download.html">Download the signed 0.9.5 APK</a>.</p>
+<p class="note">Email your Google Play address privately (never post it publicly). Want to try right this second? <a href="#guide-android">Follow the 2-minute APK guide below</a>.</p>
 </div>
 <div>
 <span class="pill">Public beta · Ready now</span>
-<h3>Windows 11 PC Studio</h3>
-<p>Install the per-user beta (no admin rights needed), point it at a music folder or network drive, and try browsing, Now Playing, Wi-Fi sync, ReplayGain levelling, CD ripping, or Lyric AI.</p>
-<p class="cta"><a class="button" href="download.html">Download Windows 0.9.5</a></p>
-<p class="note">Not code-signed yet while SignPath Foundation approval finishes; SHA-256 checksums and full source are published.</p>
+<h3>Windows 11 &amp; Linux PC Studio</h3>
+<p>Install on Windows 11 (no admin rights needed) or try the <a href="linux.html">new Linux beta</a> on Ubuntu 24.04+ and other distros. Point it at a music folder, test playback, Wi-Fi sync, CD ripping, or Lyric AI.</p>
+<p class="cta"><a class="button" href="download.html">Download PC Beta</a><a class="button ghost" href="linux.html">Linux beta info</a></p>
+<p class="note">Windows installer is unsigned while SignPath Foundation approval finishes; SHA-256 hashes and full GPLv3 source are published.</p>
 </div>
 <div>
 <span class="pill">v0.9.5 in Samsung review</span>
-<h3>Samsung Smart TVs, Jellyfin &amp; Linux</h3>
-<p>Samsung TV v0.9.5 (Tizen 7.0 and newer) is in certification review with a built-in offline sample library. Jellyfin home-server users, Cast/DLNA testers, and Linux users are also hugely helpful. The <a href="linux.html">first Linux beta</a> is ready to try on Ubuntu 24.04 and newer.</p>
-<p class="cta"><a class="button ghost" href="https://github.com/MediaVerseStudio/MediaVerse-Studio/issues/new?template=beta_feedback.md">Post beta feedback on GitHub</a></p>
+<h3>Samsung Smart TVs &amp; Jellyfin</h3>
+<p>Samsung TV v0.9.5 (Tizen 7.0 and newer) is in Samsung TV App Store certification with a built-in offline sample library. Want to test early or pair a NAS? We wrote dead-simple guides for both.</p>
+<p class="cta"><a class="button ghost" href="tv.html#get">TV install guides</a><a class="button ghost" href="jellyfin.html#setup">Jellyfin NAS/PC guide</a></p>
 </div>
+</div>
+</section>
+</div>
+
+<div id="quickstart" class="band band-teal">
+<section class="wrap" aria-labelledby="quickstart-title">
+<p class="verb">Step-by-step setup</p>
+<h2 id="quickstart-title">Get started in 5 minutes — pick your device</h2>
+<p class="lead">No developer experience required. Choose the platform you want to test and follow the numbered steps below.</p>
+<nav class="guide-pills" aria-label="Jump to platform guide">
+<a href="#guide-windows">Windows 11</a>
+<a href="#guide-linux">Linux PC</a>
+<a href="#guide-android">Android &amp; Auto</a>
+<a href="#guide-googletv">Google TV / Android TV</a>
+<a href="#guide-samsung">Samsung Smart TV</a>
+<a href="#guide-jellyfin">Optional Jellyfin</a>
+</nav>
+
+<div class="guide-grid">
+<article id="guide-windows" class="guide-card">
+<span class="pill">Desktop · Windows 11 (64-bit)</span>
+<h3>Windows 11 PC</h3>
+<p>Installs into your user account with no admin password required.</p>
+<ol class="step-list">
+<li><span class="step-num">1</span><div><b>Download the installer</b><span>Grab <code>MediaVerse-Studio-Setup.exe</code> from the <a href="download.html">Download page</a>.</span></div></li>
+<li><span class="step-num">2</span><div><b>Allow SmartScreen once</b><span>Because the beta isn&rsquo;t code-signed yet, Windows will say &ldquo;Windows protected your PC.&rdquo; Click <b>More info</b> &rarr; <b>Run anyway</b>.</span></div></li>
+<li><span class="step-num">3</span><div><b>Point at your music folder</b><span>Open MediaVerse Studio and choose your Music folder (local or NAS share). Browsing and playback are 100% read-only.</span></div></li>
+<li><span class="step-num">4</span><div><b>Turn on home sharing (optional)</b><span>Open <b>Settings &gt; TV &amp; Phone Pairing</b> and flip sharing on so your Android phone or TV can find your PC on Wi-Fi.</span></div></li>
+</ol>
+<p class="cta"><a class="button" href="download.html">Download Windows 0.9.5</a></p>
+</article>
+
+<article id="guide-linux" class="guide-card">
+<span class="pill soon">Desktop · First Linux Beta</span>
+<h3>Linux PC (Ubuntu 24.04+ &amp; other distros)</h3>
+<p>Mirrors the Windows studio: library, playback, synced lyrics, CD ripping, MP3 conversion, Jellyfin, and phone/TV sync.</p>
+<ol class="step-list">
+<li><span class="step-num">1</span><div><b>Download the right package</b><span>Grab the <code>.deb</code> for Ubuntu 24.04+ (or <code>.tar.gz</code> for Fedora, Arch, Debian, etc.) from <a href="download.html#linux">Downloads</a>.</span></div></li>
+<li><span class="step-num">2</span><div><b>Install in one command (Ubuntu)</b><span>Open a terminal in your Downloads folder and run:<br><code>sudo apt install ./MediaVerse-Studio-0.9.5-linux-beta1-amd64.deb</code></span></div></li>
+<li><span class="step-num">3</span><div><b>Test on a copy first</b><span>Because this is our very first Linux beta, point it at a copied folder of music while trying tag edits, CD ripping, or MP3 conversion.</span></div></li>
+<li><span class="step-num">4</span><div><b>Tell us your distro &amp; hardware</b><span>Let us know what worked (especially CD drives, ALSA audio, and firewalls) on GitHub!</span></div></li>
+</ol>
+<p class="cta"><a class="button" href="linux.html">Linux beta details &amp; downloads</a></p>
+</article>
+
+<article id="guide-android" class="guide-card">
+<span class="pill beta-badge">Priority #1 · Android 11+</span>
+<h3>Android Phone &amp; Android Auto</h3>
+<p>Two easy ways to test—joining the Google Play Closed Test is the fastest way to help us launch publicly.</p>
+<ol class="step-list">
+<li><span class="step-num">A</span><div><b>Recommended: Google Play Closed Test (unlocks Android Auto)</b><span>Email your Google Play address to <a href="mailto:contact@mediaverse.studio?subject=Google%20Play%20Closed%20Test%20Opt-In">contact@mediaverse.studio</a>. We&rsquo;ll send you an official Google Play opt-in link—tap <b>Accept</b>, install from the Play Store, and keep it installed for 14 days.</span></div></li>
+<li><span class="step-num">B</span><div><b>Instant option: Direct APK sideload (2 minutes)</b><span>Download <code>MediaVerse-Studio-0.9.5.apk</code> on your phone, tap the file, allow <b>Install unknown apps</b> for your browser/Files app, and tap <b>Install</b>.</span></div></li>
+<li><span class="step-num">3</span><div><b>Connect your music</b><span>Play music already on your phone right away, or open <b>Settings &gt; Sync</b> to pull albums wirelessly from your Windows/Linux PC or Jellyfin server.</span></div></li>
+</ol>
+<div class="guide-tip"><strong>Switching later?</strong> If you start with the sideloaded APK and later join Google Play, uninstall the APK first—your music files stay untouched in your Music folder.</div>
+<p class="cta"><a class="button zune" href="mailto:contact@mediaverse.studio?subject=Google%20Play%20Closed%20Test%20Opt-In">Request Play invite</a><a class="button ghost" href="download.html">Direct APK</a></p>
+</article>
+
+<article id="guide-googletv" class="guide-card">
+<span class="pill">TV · Google TV &amp; Android TV (11+)</span>
+<h3>Google TV / Android TV</h3>
+<p>Built into the same Android app—automatically launches in a remote-first 1080p living-room layout with synced lyrics.</p>
+<ol class="step-list">
+<li><span class="step-num">1</span><div><b>Easiest: Google Play Closed Test</b><span>Once opted in with your Google Play email, search for <b>MediaVerse Studio</b> right in the Play Store on your Google TV and click <b>Install</b>.</span></div></li>
+<li><span class="step-num">2</span><div><b>No Play invite yet? Sideload in 3 minutes (no PC cable!)</b><span>Install the free <b>Send Files to TV</b> app on both your phone and Google TV, send <code>MediaVerse-Studio-0.9.5.apk</code> from your phone to the TV, and open it to install.</span></div></li>
+<li><span class="step-num">3</span><div><b>Connect with a 6-digit code</b><span>Pair with your Windows/Linux PC, sign in to Jellyfin via Quick Connect, or try the built-in sample music immediately.</span></div></li>
+</ol>
+<p class="cta"><a class="button ghost" href="tv.html#google-tv-guide">Full Google TV guide &rarr;</a></p>
+</article>
+
+<article id="guide-samsung" class="guide-card">
+<span class="pill">TV · Samsung Tizen 7.0+</span>
+<h3>Samsung Smart TV (Tizen)</h3>
+<p>Currently in Samsung TV App Store review. Want to sideload it onto your Samsung TV today? It takes ~10 minutes the first time:</p>
+<ol class="step-list">
+<li><span class="step-num">1</span><div><b>Turn on TV Developer Mode</b><span>Open <b>Apps</b> on your Samsung TV, press <code>1-2-3-4-5</code> on the remote, flip <b>Developer mode</b> ON, enter your PC&rsquo;s IP address, and reboot the TV.</span></div></li>
+<li><span class="step-num">2</span><div><b>Install Tizen Studio (free from Samsung)</b><span>Install Tizen Studio with the Samsung Certificate Extension on your Windows PC and create a free Samsung author certificate.</span></div></li>
+<li><span class="step-num">3</span><div><b>Push to your TV in one command</b><span>Run <code>tools\package-tv-store.ps1 -Install &lt;TV-IP&gt;</code> and launch <b>MediaVerse Studio</b> from Apps.</span></div></li>
+</ol>
+<p class="cta"><a class="button ghost" href="tv.html#samsung-sideload">Full step-by-step Samsung TV guide &rarr;</a></p>
+</article>
+
+<article id="guide-jellyfin" class="guide-card">
+<span class="pill">Optional · NAS or Personal Computer</span>
+<h3>Add a Jellyfin Home Server</h3>
+<p>Completely optional—your PC alone pairs directly with phones and TVs. Add Jellyfin if you want your music online 24/7 even when your PC is asleep.</p>
+<ol class="step-list">
+<li><span class="step-num">1</span><div><b>Run on a PC or NAS</b><span>Install free Jellyfin on Windows/Mac/Linux in 3 minutes, or with one click in Synology, QNAP, TrueNAS, or Unraid.</span></div></li>
+<li><span class="step-num">2</span><div><b>Point Jellyfin at your Music folder</b><span>Create a <b>Music</b> library in Jellyfin and switch on <b>Quick Connect</b> in Dashboard &gt; General.</span></div></li>
+<li><span class="step-num">3</span><div><b>Approve a 6-digit code</b><span>Connect MediaVerse Studio on PC, phone, and TV—no typing passwords on a TV remote!</span></div></li>
+</ol>
+<p class="cta"><a class="button ghost" href="jellyfin.html#setup">Step-by-step Jellyfin NAS &amp; PC guide &rarr;</a></p>
+</article>
 </div>
 </section>
 </div>
