@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Linux Music Player &amp; Library Studio (In Development) · MediaVerse Studio</title>
-<meta name="description" content="MediaVerse Studio for Linux is in development with early Ubuntu .deb test builds: aiming for feature parity with Windows 11 including Zune-inspired Now Playing, Jellyfin, and Android/TV sync.">
+<title>Linux Music Player &amp; Library Studio (Beta) · MediaVerse Studio</title>
+<meta name="description" content="Try the first beta of MediaVerse Studio for Linux: a .deb for Ubuntu 24.04 and newer with the Windows program's library, CD ripping, MP3 conversion, Jellyfin, and Android/TV sync.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="MediaVerse Studio">
 <meta property="og:url" content="https://mediaverse.studio/linux.html">
-<meta property="og:title" content="MediaVerse Studio for Linux — In Development">
-<meta property="og:description" content="Help test the early Linux builds of MediaVerse Studio, our free open-source Zune-inspired music player and library manager.">
+<meta property="og:title" content="MediaVerse Studio for Linux: First Beta">
+<meta property="og:description" content="Help test the first Linux beta of MediaVerse Studio, our free open-source Zune-inspired music player and library manager.">
 <meta property="og:image" content="https://mediaverse.studio/img/pc-now-playing.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="MediaVerse Studio for Linux">
-<meta name="twitter:description" content="Early Linux test builds in development—join the beta testers.">
+<meta name="twitter:description" content="The first Linux beta is ready to try.">
 <meta name="twitter:image" content="https://mediaverse.studio/img/pc-now-playing.jpg">
 <link rel="canonical" href="https://mediaverse.studio/linux.html">
 <link rel="icon" type="image/png" href="favicon.png">
@@ -32,33 +32,35 @@
 <section class="wrap" aria-labelledby="linux-title">
 <p class="verb">Linux PC</p>
 <h1 id="linux-title">The same studio, on Linux.</h1>
-<p class="lead">The goal is a Linux program that mirrors the <a href="windows.html">Windows one</a>: organize, fix, rip, play and share, with the same screens and the same phone, TV and Jellyfin connections.</p>
-<p><span class="pill soon">In development · first test build made · no public download yet</span></p>
+<p class="lead">A Linux program that mirrors the <a href="windows.html">Windows one</a>: organize, fix, rip, play and share, with the same screens and the same phone, TV and Jellyfin connections.</p>
+<p><span class="pill soon">First beta · not yet tried on real computers</span></p>
+<p class="cta"><a class="button" href="https://github.com/MediaVerseStudio/MediaVerse-Studio/releases/download/v0.9.5-linux-beta1/MediaVerse-Studio-0.9.5-linux-beta1-amd64.deb">Download for Ubuntu (.deb, 100 MB)</a><a class="button ghost" href="https://github.com/MediaVerseStudio/MediaVerse-Studio/releases/download/v0.9.5-linux-beta1/MediaVerse-Studio-0.9.5-linux-beta1-x64.tar.gz">Other distributions (.tar.gz, 127 MB)</a></p>
+<p class="note">On Ubuntu, in the folder you downloaded it to: <code>sudo apt install ./MediaVerse-Studio-0.9.5-linux-beta1-amd64.deb</code>. <a href="download.html#linux">Checksums and source</a>.</p>
 </section>
 </div>
 
 <div class="band band-paper">
 <section class="wrap" aria-labelledby="carry-title">
 <h2 id="carry-title">Where it stands</h2>
-<p class="lead">The first test build was made on 27 November 2026: an installer (<b>.deb</b>) for Ubuntu 24.04 and newer, and an archive for other distributions. On a clean Ubuntu test machine it installs, starts, reads a music folder and switches sharing on. Nobody has used it on their own Linux computer yet.</p>
+<p class="lead">The beta is an installer (<b>.deb</b>) for 64-bit Ubuntu 24.04 and newer, and an archive for other distributions. Our automatic checks install it on a clean Ubuntu machine, read a music folder, play, rip a made-up disc image, convert songs and switch sharing on. Nobody has used it on their own Linux computer yet, so keep a copy of your music.</p>
 <div class="facts">
-<div><h3>In the test build, to be tried</h3><ul>
-<li>The same screens as on Windows</li>
-<li>Library, playback, lyrics, review and tag tools</li>
+<div><h3>In the beta, to be tried</h3><ul>
+<li>The same screens as on Windows: library, playback, lyrics, review and tag tools</li>
+<li>CD ripping, with secure reading and AccurateRip</li>
+<li>Converting M4A, Apple Lossless, FLAC, WAV and Ogg Vorbis to MP3</li>
 <li>Sharing with TVs and phones, casting and Jellyfin</li>
-<li>The Android and TV apps need no change</li>
 </ul></div>
-<div><h3>Not in it yet</h3><ul>
-<li>Reading and ripping CDs</li>
-<li>Converting other formats to MP3, which uses Windows' own decoders today</li>
-<li>The Lyric AI and photo reader downloads</li>
-<li>Firewall help</li>
+<div><h3>Especially in need of testers</h3><ul>
+<li>A real CD or DVD drive</li>
+<li>Exclusive output (ALSA) on a real sound card</li>
+<li>The photo reader download, and the Lyric AI</li>
+<li>Firewall help with ufw or firewalld</li>
+<li>Any distribution other than Ubuntu</li>
 </ul></div>
-<div><h3>The order of work</h3><ul>
-<li>Try the build on real computers and fix what turns up</li>
-<li>Converting, then CD ripping</li>
-<li>AppImage, .rpm and Flatpak packages</li>
-<li>The Lyric AI</li>
+<div><h3>Known limits, and next</h3><ul>
+<li>WMA, Opus and HE-AAC songs cannot be converted to MP3 on Linux; they stay as they are</li>
+<li>No automatic updates: install the newer file over the old one</li>
+<li>Planned: AppImage, .rpm and Flatpak packages</li>
 </ul></div>
 </div>
 <p class="note">A feature is called working only once it has been used on a real Linux computer. Until then, the Windows page describes the target, not what is proven on Linux.</p>
@@ -69,7 +71,7 @@
 <section class="wrap" aria-labelledby="help-title">
 <div class="callout">
 <h2 id="help-title">Use Linux? We would like your help</h2>
-<p>Testers on different distributions, desktops and hardware, especially with CD drives, will be what makes this build good. Say hello on the issue board with your distribution and what you would use first, and ask to try the test build.</p>
+<p>Testers on different distributions, desktops and hardware, especially with CD drives, will be what makes this build good. Say hello on the issue board with your distribution and what you would use first, and tell us what worked and what did not.</p>
 <p class="cta"><a class="button" href="https://github.com/MediaVerseStudio/MediaVerse-Studio/issues/new/choose">Say hello on GitHub</a><a class="button ghost" href="https://github.com/MediaVerseStudio/MediaVerse-Studio/blob/main/docs/linux-plan.md">Read the full plan</a></p>
 </div>
 </section>

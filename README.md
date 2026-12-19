@@ -8,7 +8,7 @@ https://mediaverse.studio. Plain HTML and one stylesheet, no build step: edit a 
 | `index.html` | The short overview: organize, fix, share, and a card for each platform |
 | `windows.html` | The Windows program in depth, and the comparison with other players |
 | `android.html`, `tv.html`, `jellyfin.html` | Each in depth |
-| `linux.html` | The Linux plan. Nothing is listed as working until it has been tried on Linux |
+| `linux.html` | The Linux beta: download, what to try, known limits. Nothing is listed as working until it has been tried on a real Linux computer |
 | `roadmap.html` | Working, in beta testing, next, planned; the beta call |
 | `download.html` | The current release, what changed, checksums, the code signing policy |
 | `privacy.html` | What the program sends where |
