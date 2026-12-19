@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FAQ — Frequently Asked Questions · MediaVerse Studio</title>
+<meta name="description" content="Answers to common questions about MediaVerse Studio: features, supported formats, library setup, synchronized lyrics, AccurateRip CD ripping, Wi-Fi sync, Jellyfin NAS/PC setup, TV sideloading, troubleshooting, and joining the beta.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MediaVerse Studio">
+<meta property="og:url" content="https://mediaverse.studio/faq.html">
+<meta property="og:title" content="MediaVerse Studio FAQ — Setup, Features, Lyrics, Sync &amp; Beta Testing">
+<meta property="og:description" content="Everything you need to decide if MediaVerse Studio fits your music collection—plus setup tips, troubleshooting, and how to join the beta.">
+<meta property="og:image" content="https://mediaverse.studio/img/pc-now-playing.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MediaVerse Studio FAQ">
+<meta name="twitter:description" content="Common questions about features, formats, synced lyrics, Jellyfin, TV sideloading, troubleshooting, and joining the beta.">
+<meta name="twitter:image" content="https://mediaverse.studio/img/pc-now-playing.jpg">
+<link rel="canonical" href="https://mediaverse.studio/faq.html">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="logo.png">
+<link rel="stylesheet" href="style.css">
+<script src="theme.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is MediaVerse Studio, and how is it different from MusicBee or MediaMonkey?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "MediaVerse Studio is a free, open-source (GPLv3) music player and library manager inspired by Microsoft Zune Desktop and Zune HD. Beyond local playback and tag management, it includes built-in AccurateRip CD ripping, local AI lyric timing, wireless Wi-Fi sync to Android and Android Auto, native living-room apps for Samsung Smart TVs (Tizen 7.0+) and Google TV, and optional Jellyfin home-server sync—with zero ads, accounts, or paid tiers."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Will MediaVerse Studio modify, move, or rename my music files automatically?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Browsing, scanning, playlists, favorites, and playback are 100% read-only. Tag repairs, artwork embedding, lyric writing, and folder organizing only run when you explicitly review a preview and click Save, and most include one-click Undo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which audio formats does MediaVerse Studio support?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "MediaVerse Studio is designed to be MP3-first while supporting playback and embedded tag, cover art, and lyrics editing across MP3, FLAC, M4A, MP4, OGG, Opus, and WAV. CD ripping supports lossless FLAC archives and LAME 4.1 MP3s."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do synchronized (time-stamped) lyrics work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "MediaVerse Studio reads both embedded lyrics tags (ID3 SYLT/USLT, Vorbis/Opus SYNCEDLYRICS/LYRICS, MP4 tags) and external .lrc sidecar files. You can fetch timed lyrics automatically via LRCLIB, sync plain lyrics privately on your own PC with the local Lyric AI, scan CD booklet photos, or tap-to-time them in the built-in Timing Editor."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need a Jellyfin server to use MediaVerse Studio?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Jellyfin is completely optional. The Windows and Linux desktop apps pair and sync directly with Android phones, Google TV, Samsung Smart TVs, and Cast/DLNA speakers over your home Wi-Fi. Add Jellyfin on a NAS or always-on computer if you want your music reachable 24/7 even when your main PC is asleep."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I join the beta and report bugs or request features?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Windows and Linux betas can be downloaded directly from mediaverse.studio/download.html. To join the Google Play Closed Test for Android, Android Auto, and Google TV, email your Google Play address privately to contact@mediaverse.studio. Bug reports and feature ideas go on the GitHub issue board."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="./"><svg class="brand-mark" viewBox="0 0 256 256" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="site-prism" x1="40" y1="36" x2="226" y2="218" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="var(--accent, #ff1e8e)"/><stop offset="100%" stop-color="var(--accent-2, #ff7a00)"/></linearGradient></defs><polygon points="44,72 78,32 224,128 78,224 44,184" stroke="url(#site-prism)" stroke-width="14" stroke-linejoin="round"/><polygon points="94,80 176,128 94,176" stroke="url(#site-prism)" stroke-width="14" stroke-linejoin="round"/><path d="M78 32 L94 80 M44 72 L94 80 M44 184 L94 176 M78 224 L94 176 M176 128 L224 128" stroke="url(#site-prism)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Media<span>Verse</span> Studio</b></a>
+<nav aria-label="Site"><a href="./">Home</a><a href="windows.html">Windows</a><a href="android.html">Android</a><a href="tv.html">Smart TV</a><a href="jellyfin.html">Jellyfin</a><a href="zune-alternative.html">Zune Legacy</a><a href="compare.html">Compare</a><a href="download.html">Download</a><a class="nav-beta" href="beta.html">Join Beta</a></nav>
+</div></header>
+
+<main>
+<div class="band band-hero">
+<section class="wrap" style="padding-top:2.8rem;padding-bottom:2.4rem">
+<div class="zune-bar" aria-hidden="true"></div>
+<p class="verb">Frequently Asked Questions</p>
+<h1><span>Everything you want to know</span> before trying MediaVerse Studio.</h1>
+<p class="lead">Whether you&rsquo;re coming from Zune, MusicBee, MediaMonkey, iTunes, or Jellyfin, here are honest answers about how MediaVerse Studio works, how to set it up, how to fix common hiccups, and how to join the beta.</p>
+<nav class="guide-pills" aria-label="Jump to FAQ section">
+<a href="#about">Is it right for me?</a>
+<a href="#setup">Library &amp; setup</a>
+<a href="#lyrics-tags">Lyrics, tags &amp; ripping</a>
+<a href="#sync-tv">Phones, TVs &amp; Jellyfin</a>
+<a href="#troubleshooting">Troubleshooting</a>
+<a href="#beta-feedback">Beta &amp; feedback</a>
+</nav>
+</section>
+</div>
+
+<div id="about" class="band band-paper">
+<section class="wrap" aria-labelledby="about-title">
+<p class="verb">Evaluating MediaVerse Studio</p>
+<h2 id="about-title">Is MediaVerse Studio right for my collection?</h2>
+<div class="faq-list">
+<details class="faq-item" open>
+<summary>What is MediaVerse Studio, and how is it different from MusicBee, MediaMonkey, or Spotify?</summary>
+<p>MediaVerse Studio is built specifically for people who <strong>own their music files</strong> and want the album-first joy of Microsoft Zune Desktop &amp; Zune HD without subscriptions, ads, or accounts. Unlike streaming apps, your library stays on your own drives. Compared to classic desktop players like MusicBee or MediaMonkey, MediaVerse Studio is 100% open source (GPLv3), bundles <strong>local AI lyric timing</strong> and <strong>AccurateRip CD ripping</strong> out of the box, and pairs directly with dedicated apps for <strong>Android, Android Auto, Google TV, and Samsung Smart TVs</strong> (plus optional Jellyfin sync). See the <a href="compare.html">side-by-side comparison</a>.</p>
+</details>
+<details class="faq-item">
+<summary>Is it really 100% free? Is there a paid &ldquo;Pro&rdquo; tier or tracking?</summary>
+<p>Completely free and open source under the GNU GPLv3+. There is no paid tier, no trial limit, no account sign-in, no ads, and zero telemetry or analytics. Every line of source code is public on <a href="https://github.com/MediaVerseStudio/MediaVerse-Studio">GitHub</a>.</p>
+</details>
+<details class="faq-item">
+<summary>Will MediaVerse Studio modify, rename, or move my existing music files automatically?</summary>
+<p><strong>No.</strong> Browsing, scanning, searching, playlists, favorites, and playback are strictly <strong>read-only</strong>. Any tool that writes to your files—tag repair, artwork embedding, synced lyrics, or folder organizing—shows you a clear preview first, only writes when you click <b>Save</b>, and most edits include one-click <b>Undo</b>.</p>
+</details>
+<details class="faq-item">
+<summary>Which audio formats are supported?</summary>
+<p>MediaVerse Studio is designed to be <strong>MP3-first</strong> for maximum compatibility across phones, cars, and TVs, while supporting playback and embedded tag, cover art, and lyrics editing across <strong>MP3, FLAC, M4A, MP4, OGG, Opus, and WAV</strong>. When ripping CDs, you can archive lossless <strong>FLAC</strong> and encode high-quality <strong>LAME 4.1 MP3s</strong> (V0 or 320 kbps), with optional ReplayGain volume levelling (-18 LUFS).</p>
+</details>
+<details class="faq-item">
+<summary>Which devices and operating systems work with it?</summary>
+<p><b>Desktop:</b> Windows 11 (64-bit) and Linux beta (Ubuntu 24.04+ <code>.deb</code> and <code>.tar.gz</code> for other distros).<br><b>Mobile &amp; Car:</b> Android 11+ phones and tablets, including Android Auto.<br><b>Living Room TVs:</b> Google TV / Android TV (Android 11+) and Samsung Smart TVs running <strong>Tizen 7.0 and newer</strong>.<br><b>Speakers &amp; Servers:</b> Chromecast, DLNA speakers, USB drives (on Samsung TV), and optional Jellyfin home servers.</p>
+</details>
+</div>
+</section>
+</div>
+
+<div id="setup" class="band band-dark">
+<section class="wrap" aria-labelledby="setup-title">
+<p class="verb">Library &amp; organization</p>
+<h2 id="setup-title">Getting started &amp; organizing your library</h2>
+<div class="faq-list">
+<details class="faq-item" open>
+<summary>How should my music folders be organized?</summary>
+<p>MediaVerse Studio reads your existing folders right where they are—you do not need to reorganize anything to start listening. Keeping each album in its own folder (such as <code>Artist/Album/01 Track.mp3</code>) is the cleanest layout and also matches what Jellyfin expects. If your folders are messy from years of ripping, the built-in Organizer can preview a clean layout and move files safely with covers and <code>.lrc</code> lyrics kept together.</p>
+</details>
+<details class="faq-item">
+<summary>Why are some songs missing, or why is one album split into two?</summary>
+<p>Split albums almost always come from inconsistent <b>Album Artist</b> or <b>Album</b> tags (for example, a soundtrack or compilation where each track has a different guest artist and no shared &ldquo;Various Artists&rdquo; Album Artist). Open <b>Review &gt; Fix tags</b> or <b>Album Align</b> to spot and unify split albums in a few clicks. If you added files outside the app, click <b>Rescan</b> to pick them up.</p>
+</details>
+<details class="faq-item">
+<summary>Can I keep my music on an external hard drive or a NAS?</summary>
+<p>Yes. On Windows or Linux, point MediaVerse Studio at your external drive or mapped network share (e.g. <code>M:\Music</code>). If your music lives on a NAS, running optional <a href="jellyfin.html#setup">Jellyfin on the NAS</a> lets your phones and TVs keep playing even when your PC is turned off, while your PC still edits tags and rips CDs directly to the NAS share.</p>
+</details>
+<details class="faq-item">
+<summary>Can I customize the colors, theme, and visualizers?</summary>
+<p>Yes! Pick from bold Zune-inspired color themes (including Zune Pulse, Jellyfin Violet, Industrial Silver, and more) or let Now Playing automatically pull colors from the currently playing album cover. You can also choose between synchronized lyrics, organic low-power visualizers, or a clean cover-art glow.</p>
+</details>
+</div>
+</section>
+</div>
+
+<div id="lyrics-tags" class="band band-plum">
+<section class="wrap" aria-labelledby="lyrics-title">
+<p class="verb">Lyrics, tags &amp; CD ripping</p>
+<h2 id="lyrics-title">How lyrics, metadata, artwork &amp; ripping work</h2>
+<div class="faq-list">
+<details class="faq-item" open>
+<summary>How do synchronized (time-stamped) lyrics work, and where are they stored?</summary>
+<p>MediaVerse Studio reads both <strong>embedded lyrics tags</strong> inside your audio files (ID3 <code>SYLT</code>/<code>USLT</code> on MP3, <code>SYNCEDLYRICS</code>/<code>LYRICS</code> on FLAC/OGG/Opus, and <code>&copy;lyr</code> on M4A/MP4) and external <code>.lrc</code> sidecar files sitting beside the song. When you save lyrics in MediaVerse Studio, they are embedded directly into the audio file so they automatically travel with the track to your phone, car, and TV.</p>
+</details>
+<details class="faq-item">
+<summary>How do I get synced lyrics for songs that don&rsquo;t have them yet?</summary>
+<p>Open <b>Review &gt; Lyrics</b> on your PC to walk through four built-in tools:<br>1. <b>Online lookup (LRCLIB):</b> Bulk-matches your library against the free, community-run LRCLIB database.<br>2. <b>Booklet Photo OCR:</b> Snap photos of a CD booklet&rsquo;s lyric pages to pull the words in.<br>3. <b>Local Lyric AI:</b> Runs privately on your own computer (no audio uploaded to the cloud) to listen to the singing and align words to timestamps.<br>4. <b>Timing Editor:</b> Paste any <code>.lrc</code> or plain text and tap along with the song to fine-tune lines with undo.</p>
+</details>
+<details class="faq-item">
+<summary>How accurate is the CD ripper?</summary>
+<p>MediaVerse Studio uses secure extraction and checks every ripped track against the <strong>AccurateRip</strong> database to verify bit-for-bit accuracy. For pressings not in AccurateRip, it runs an automatic <strong>audio defect scan</strong> to flag clicks, dropouts, clipping, or silent tracks before you put the disc away. Metadata is fetched from MusicBrainz and gnudb, and it warns you if the album is already in your library.</p>
+</details>
+<details class="faq-item">
+<summary>Does MediaVerse Studio embed cover art or use folder cover.jpg files?</summary>
+<p>It reads both, and when you fix or add artwork it embeds clean, properly sized JPEG front covers directly into your audio files so every player, phone, car head unit, and TV displays sharp art reliably. It can also find high-resolution replacements from Cover Art Archive, iTunes, and Deezer, plus free Wikimedia artist photos.</p>
+</details>
+</div>
+</section>
+</div>
+
+<div id="sync-tv" class="band band-teal">
+<section class="wrap" aria-labelledby="sync-title">
+<p class="verb">Multi-device ecosystem</p>
+<h2 id="sync-title">Wireless sync, Android Auto, Smart TVs &amp; Jellyfin</h2>
+<div class="faq-list">
+<details class="faq-item" open>
+<summary>How does wireless Wi-Fi sync to my Android phone work?</summary>
+<p>Switch on sharing in <b>Settings &gt; TV &amp; Phone Pairing</b> on your PC (or connect to your Jellyfin server). On your Android phone, pick the specific artists, albums, playlists, or &ldquo;everything&rdquo; you want offline. MediaVerse Studio copies only what changed over home Wi-Fi, merges playlists and flagged songs both ways, and <strong>never deletes music you already had on your phone</strong>.</p>
+</details>
+<details class="faq-item">
+<summary>How do I use MediaVerse Studio in my car with Android Auto?</summary>
+<p>Join our <a href="beta.html">Google Play Closed Test</a> and install MediaVerse Studio from the Play Store. Google Play builds unlock Android Auto automatically—no developer mode required—giving you large album art and easy browsing by Favorites, Recent, Albums, Artists, Playlists, Genres, and Songs.</p>
+</details>
+<details class="faq-item">
+<summary>How do I install MediaVerse Studio on Google TV or Samsung Smart TV?</summary>
+<p>We wrote plain, non-scary step-by-step guides for both platforms on the <a href="tv.html#get">Smart TV page</a>:<br>&bull; <b>Google TV / Android TV (live in 0.9.5):</b> Install straight from Google Play via our closed test, or sideload in 3 minutes with no cables using <i>Send Files to TV</i> or <i>Downloader</i> (<a href="tv.html#google-tv-guide">Google TV guide</a>).<br>&bull; <b>Samsung Smart TV (Tizen 7.0+):</b> Currently in Samsung TV App Store certification; until it appears in the store, follow our 5-step Developer Mode guide (<a href="tv.html#samsung-sideload">Samsung TV guide</a>).</p>
+</details>
+<details class="faq-item">
+<summary>Do I need a Jellyfin server, and how hard is it to set up?</summary>
+<p><strong>No—Jellyfin is 100% optional.</strong> Your PC alone shares directly with your phone and TV over Wi-Fi. If you want your music reachable 24/7 while your PC is asleep (or want household profiles), Jellyfin takes about 5 minutes to install on a personal computer or a NAS (Synology, QNAP, TrueNAS, Unraid). Follow our <a href="jellyfin.html#setup">step-by-step Jellyfin NAS &amp; PC setup guide</a>.</p>
+</details>
+</div>
+</section>
+</div>
+
+<div id="troubleshooting" class="band band-dark">
+<section class="wrap" aria-labelledby="trouble-title">
+<p class="verb">Common hiccups</p>
+<h2 id="trouble-title">Troubleshooting setup problems</h2>
+<div class="faq-list">
+<details class="faq-item" open>
+<summary>Windows SmartScreen says &ldquo;Windows protected your PC&rdquo; when I run the installer.</summary>
+<p>The 0.9.5 beta installer is not code-signed yet while we finish onboarding with the <strong>SignPath Foundation</strong> for free open-source code signing. Click <b>More info</b> &rarr; <b>Run anyway</b>. You can verify the exact SHA-256 hash on the <a href="download.html">Download page</a> or inspect and build the full GPLv3 source on GitHub.</p>
+</details>
+<details class="faq-item">
+<summary>My phone or TV can&rsquo;t find my computer on Wi-Fi.</summary>
+<p>Check three quick things:<br>1. MediaVerse Studio is open on your PC and sharing is switched ON under <b>Settings &gt; TV &amp; Phone Pairing</b>.<br>2. Both devices are on the <strong>same home Wi-Fi network</strong> (not a Guest Wi-Fi or isolated VLAN).<br>3. Your firewall allows MediaVerse Studio on your Private/Home network (Windows Defender Firewall prompt, or <code>ufw</code>/<code>firewalld</code> on Linux). You can also type your PC&rsquo;s local IP address directly on the TV or phone.</p>
+</details>
+<details class="faq-item">
+<summary>Jellyfin can&rsquo;t see my music files on my NAS, or Quick Connect won&rsquo;t work.</summary>
+<p>The #1 NAS issue is folder permissions: make sure your NAS grants the Jellyfin system user (or Docker <code>PUID</code>/<code>PGID</code>) at least <b>Read</b> permission on your Music shared folder, and ensure each album is in its own folder. For Quick Connect, verify <b>Enable Quick Connect</b> is checked in Jellyfin&rsquo;s <b>Dashboard &gt; General</b> and port <code>8096</code> is reachable on your home network.</p>
+</details>
+<details class="faq-item">
+<summary>Android says &ldquo;App not installed&rdquo; when switching between the APK and Google Play.</summary>
+<p>Google Play re-signs builds with its store key, so Android won&rsquo;t let one overwrite the other directly. Uninstall the sideloaded <code>.apk</code> first, then install from Google Play (or vice versa). Your music files remain untouched in your phone&rsquo;s Music folder.</p>
+</details>
+<details class="faq-item">
+<summary>Why didn&rsquo;t a live or remastered track get automatic timed lyrics?</summary>
+<p>If your file&rsquo;s length differs noticeably from the recording in LRCLIB (common for live versions, extended mixes, or hidden tracks), MediaVerse Studio intentionally strips the mismatched timestamps rather than scrolling out of sync. It still keeps the plain words so you can align them accurately with the <b>Timing Editor</b> or <b>Local Lyric AI</b>.</p>
+</details>
+</div>
+</section>
+</div>
+
+<div id="beta-feedback" class="band band-night">
+<section class="wrap" aria-labelledby="beta-title">
+<p class="verb">Beta programs &amp; community</p>
+<h2 id="beta-title">Joining the beta, reporting bugs &amp; requesting features</h2>
+<div class="faq-list">
+<details class="faq-item" open>
+<summary>How do I join the Google Play Closed Test (Android, Android Auto &amp; Google TV)?</summary>
+<p>Google requires <strong>12 opted-in testers for 14 consecutive days</strong> before a new developer can publish publicly on Google Play. Send your Google Play email address privately to <a href="mailto:contact@mediaverse.studio?subject=Google%20Play%20Closed%20Test%20Opt-In">contact@mediaverse.studio</a>. We&rsquo;ll add you and reply with the official Google Play invite link—tap Accept, install on your phone or Google TV, and keep it installed for 14 days.</p>
+</details>
+<details class="faq-item">
+<summary>How do I test Windows, Linux, or Samsung TV?</summary>
+<p>No invite is needed for Windows or Linux—download them straight from the <a href="download.html">Download page</a> (see <a href="beta.html#quickstart">5-minute setup guides</a>). For Samsung Smart TVs (Tizen 7.0+), follow our <a href="tv.html#samsung-sideload">step-by-step sideload guide</a> while v0.9.5 finishes Samsung TV App Store review.</p>
+</details>
+<details class="faq-item">
+<summary>How do I report a bug or suggest a new feature?</summary>
+<p>Post on the <a href="https://github.com/MediaVerseStudio/MediaVerse-Studio/issues/new/choose">GitHub issue board</a>—we have templates for bug reports, beta feedback, and feature requests. For bugs, include your version (from <b>Settings &gt; About</b>), your device/OS, what you did, and what happened. Don&rsquo;t have a GitHub account? Email <a href="mailto:contact@mediaverse.studio">contact@mediaverse.studio</a> anytime.</p>
+</details>
+</div>
+<div class="callout" style="margin-top:2rem">
+<h3>Still have a question?</h3>
+<p>Check the <a href="beta.html#quickstart">5-minute setup guides</a>, browse the <a href="support.html">Support page</a>, or ask directly on GitHub—every question helps us make MediaVerse Studio clearer for everyone.</p>
+<p class="cta"><a class="button zune" href="beta.html">Join the Beta</a><a class="button ghost" href="download.html">Download 0.9.5</a><a class="button ghost" href="https://github.com/MediaVerseStudio/MediaVerse-Studio/issues/new/choose">Ask on GitHub</a></p>
+</div>
+</section>
+</div>
+</main>
+
+<footer class="foot"><div class="wrap">
+<p>MediaVerse Studio is free software under the GNU GPLv3+. No ads, no accounts, no tracking.</p>
+<p><a href="beta.html">Join Beta</a> · <a href="faq.html">FAQ</a> · <a href="zune-alternative.html">Zune Legacy</a> · <a href="compare.html">Compare</a> · <a href="download.html">Download</a> · <a href="roadmap.html">Roadmap</a> · <a href="linux.html">Linux</a> · <a href="privacy.html">Privacy</a> · <a href="support.html">Support</a> · <a href="https://github.com/MediaVerseStudio/MediaVerse-Studio">GitHub</a></p>
+<div class="foot-theme" aria-label="Site theme"><span>Theme:</span><span class="theme-dots" data-theme-dots="compact"></span></div></div></footer>
+</body>
+</html>

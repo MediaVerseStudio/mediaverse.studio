@@ -2,11 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://mediaverse.studio/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://mediaverse.studio/beta.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://mediaverse.studio/faq.html</loc>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://mediaverse.studio/zune-alternative.html</loc>
@@ -26,19 +30,19 @@
   </url>
   <url>
     <loc>https://mediaverse.studio/tv.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://mediaverse.studio/jellyfin.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://mediaverse.studio/linux.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://mediaverse.studio/download.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://mediaverse.studio/roadmap.html</loc>
